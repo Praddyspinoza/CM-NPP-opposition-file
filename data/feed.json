@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:43:36.014277+00:00",
+  "generated_at": "2026-11-29T07:37:10.856223+00:00",
   "status": "updated",
   "items": [
     {
@@ -3663,6 +3663,21 @@
       "primary": false
     },
     {
+      "id": "e54e49e4202aa22d2893",
+      "leader": "ardent",
+      "date": "2026-10-28T07:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "CM, Ardent remember Catholic priest who bridged interfaith divide - Highland Post",
+      "summary": "CM, Ardent remember Catholic priest who bridged interfaith divide Highland Post",
+      "source": "Highland Post",
+      "reported_source": "Highland Post",
+      "source_domain": "highlandpost.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTTA1SnV5akhMaVUwZWRSQWdkbkowdE1qT0JrUzdaNGRfOV9LazhBbnFuajRkV1dpTmk3UXc2cFF1TzMyX3JvSVl4Y0FWYnRGbHo0aXdmaktGRE4yc2dTVlNQTkxYaC1jcExHWWpJRWxzdThaSGdzS3pQZVVpQWFSSEtrcDFOWjhMU2tVVmYtMFdxckY4?oc=5",
+      "primary": false
+    },
+    {
       "id": "072b16f784d17e1b4059",
       "leader": "saleng",
       "date": "2026-10-28T01:07:24+00:00",
@@ -7077,6 +7092,21 @@
       "primary": false
     },
     {
+      "id": "b4b5047359853f37fc89",
+      "leader": "bernard",
+      "date": "2026-09-06T07:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Assam: 180 ml and 375 ml liquor bottles to return to bars, restaurants - NE NOW",
+      "summary": "Assam: 180 ml and 375 ml liquor bottles to return to bars, restaurants NE NOW",
+      "source": "Northeast Now",
+      "reported_source": "NE NOW",
+      "source_domain": "nenow.in",
+      "source_tier": "Regional / national media",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ0IzM0xtQnp5aWpncFphRlowQXliSWRWMEtET1A5WXF6eTVNNEN0eEh0cW52ZDNIYlNsNWNCeTl5SFJWZGxzNkVaSDh6czdGMVVERGtMd2lJdHhZNXBaNGxiTWtfbGxzWml0RHh0WGxQdExLT1ZHNXd4U0lBLXBMSHlONGRJX0dHdDQ5a05Nd3dLclJvOHlMeXJ1MDRoMHhSNUE?oc=5",
+      "primary": false
+    },
+    {
       "id": "4e62ae3e45a34a2f3442",
       "leader": "mukul",
       "date": "2026-09-05T08:30:16+00:00",
@@ -7464,33 +7494,6 @@
       "source_domain": "highlandpost.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLalBPZXlkR29kcjNUQmd6Mi1VdGdjaXMyWWp2SEJ4TmtDcXhjbWFsdGlPaGdEdi1aRnJQMXNPYXd5LVNnelBVajd0SFJPejZJaVBTNGN5akVST3N1WnYtUmFiOHNZT3oybWpkMmUxZFNOam1vRndz?oc=5",
-      "primary": false
-    },
-    {
-      "id": "seed-3",
-      "leader": "ardent",
-      "date": "2026-08-26T09:00:00+05:30",
-      "type": "news",
-      "category": "Governance",
-      "title": "VPP chief places 10-point charter before Assembly",
-      "summary": "Reporting described demands covering land, recruitment, jobs, influx, industrial projects, education and natural resources.",
-      "source": "Meghalaya Today",
-      "url": "https://meghalayatoday.com/ardent-basaiawmoit-demands-scrapping-of-lumpongdeng-project-shree-cement-hearing/",
-      "primary": false
-    },
-    {
-      "id": "0bea25a8efedff14800f",
-      "leader": "mukul",
-      "date": "2026-08-26T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Meghalaya Assembly unanimously rejects uranium mining - EastMojo",
-      "summary": "Meghalaya Assembly unanimously rejects uranium mining EastMojo",
-      "source": "EastMojo",
-      "reported_source": "EastMojo",
-      "source_domain": "eastmojo.com",
-      "source_tier": "Regional / national media",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRnVieDJyNndUZGNrWUVPeEdEcGpDeGE3eHpHSnRPT2xjM3RhVlF0Q0pOX0w1ZG0tM2plMlJEVWhkbjJIZThiQndlNjJ0aTRoZFRPTFdBZjlJS243bkJhM2E4Y3BXYXlLYnJvSXFvR3ZFdXBDempKVFp4dnlqM1VMSURnUjBveWNqWkQ5a1NDSmhWamltOVR6OTdZRFU?oc=5",
       "primary": false
     }
   ]
