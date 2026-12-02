@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-02T18:12:41.916589+00:00",
+  "generated_at": "2026-12-02T21:40:08.468469+00:00",
   "status": "updated",
   "items": [
+    {
+      "id": "8fc8c481f1f2fb800574",
+      "leader": "mukul",
+      "date": "2026-12-02T03:59:16+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "NE NOW NEWS, Author at NorthEast Now - Page 6000 of 6027 - NE NOW",
+      "summary": "NE NOW NEWS, Author at NorthEast Now - Page 6000 of 6027 NE NOW",
+      "source": "Northeast Now",
+      "reported_source": "NE NOW",
+      "source_domain": "nenow.in",
+      "source_tier": "Regional / national media",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HVVA3M3BtZm9uLWdHNm1ial90dUZNa0ZMa2w2QjBxMGFxelJLYmNIX0I2ZC1VVlM2d2Q1UnlzQTI1Z1BKbDdtZHAzTDhramVLZzhJdHdBRQ?oc=5",
+      "primary": false
+    },
     {
       "id": "0e582ddc6751df12e77d",
       "leader": "saleng",
@@ -315,21 +330,6 @@
       "source_domain": "meghalaya.gov.in",
       "source_tier": "Official / institutional",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyUEhQY1VhQUpMUU15MEsyUjREMlJfa3hHaGhCU2hNYS12SUZrdUc4WXRrd1laR1VfQnY5Ymh4LURqa28zNlRpVHp5LUM4T1FIQV9Qbm9aNzdXalQ0eXFPYkxnRTFYVElPbnhrdXFPT1I3RktJQ1Jv?oc=5",
-      "primary": true
-    },
-    {
-      "id": "7632ad4775481e48f4ee",
-      "leader": "mukul",
-      "date": "2026-11-27T11:11:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Members of Meghalaya Legislative Assembly - Meghalaya Government Portal",
-      "summary": "Members of Meghalaya Legislative Assembly Meghalaya Government Portal",
-      "source": "Government of Meghalaya",
-      "reported_source": "Meghalaya Government Portal",
-      "source_domain": "meghalaya.gov.in",
-      "source_tier": "Official / institutional",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Wc1hJMVI0blQ2WEhMaHIxUjIxeUlxOHd3azRfWW9hX1JNN0hpb1BhLTdWMEFGVS1IbmJkaDJrMDZQVlNzUkpuQnh5RTFRSVhBRGk3ZWJreU9BWHB5T2djWVhn?oc=5",
       "primary": true
     },
     {
@@ -965,7 +965,7 @@
     {
       "id": "509822e35aa93bc0e303",
       "leader": "bernard",
-      "date": "2026-11-21T09:40:51+00:00",
+      "date": "2026-11-21T08:00:00+00:00",
       "type": "news",
       "category": "News",
       "title": "BJP distances itself from Marak’s RTI on Gospel Fest funding, says move was in personal capacity - Hub News",
@@ -990,6 +990,21 @@
       "source_domain": "highlandpost.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTDlwbGxlcEZlWE1RZkdRcUg5Qm96bU5reW1keEFoMy0zd2RNWWg0cVJIVDZOUy1JNjdScFNMWEFid05zWGtueDEzVGV0NzZTTmx3RW0xRmExbDhTUEJBNEpGWXZxaEJuY25vaDVybmFBc1lXTndVSE5lX1dsS3hMLU1IbEU3Tl95SGc?oc=5",
+      "primary": false
+    },
+    {
+      "id": "a232127543294f6f50ca",
+      "leader": "bernard",
+      "date": "2026-11-21T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "BJP seeks CMO accountability over Gospel Fest funding - The Shillong Times",
+      "summary": "BJP seeks CMO accountability over Gospel Fest funding The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1BBcGhxczdsbktzUVEtenh0TllnMTRUZHBVRTluU2VLM0pycXQ4N2F0ckZpMVhYV1dsZHZXT3dyOVFyQUVIR285NkFWeVByWUUydlF6R2RCcjRydWdsMEczN1c4M3pqdlFTYU42RTdMQklrNGgwRUVVdkowVXh2Sl94UkMzRU9BZlI0Mlp4RHRHS3ktQl9vYjNB?oc=5",
       "primary": false
     },
     {
@@ -1020,21 +1035,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd3dReDNjQ3I3WEZYNnNtNHM3SlhJTm5Cbmk4OXVHVjRhN1FNTlplQUdHbTRFcDN2RjlUNnprc1RoMmFYU011bDdHUVN2T1RSelJvZHRmUzYtWGkwWS0td3NlazhYcUNXbG83bXdlUWFLUGVUbE14NzVaVGNMbWJaRWh4aUw5OTJSYTd5RmE5REhsTERBZ2N3Sl9XWGhUZ21IYzY3VXkteWhmSUtoWWFQUF9oMk8xMEtqVmYyVGtFRG1zYWliRlhr?oc=5",
-      "primary": false
-    },
-    {
-      "id": "a232127543294f6f50ca",
-      "leader": "bernard",
-      "date": "2026-11-21T00:47:05+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "BJP seeks CMO accountability over Gospel Fest funding - The Shillong Times",
-      "summary": "BJP seeks CMO accountability over Gospel Fest funding The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1BBcGhxczdsbktzUVEtenh0TllnMTRUZHBVRTluU2VLM0pycXQ4N2F0ckZpMVhYV1dsZHZXT3dyOVFyQUVIR285NkFWeVByWUUydlF6R2RCcjRydWdsMEczN1c4M3pqdlFTYU42RTdMQklrNGgwRUVVdkowVXh2Sl94UkMzRU9BZlI0Mlp4RHRHS3ktQl9vYjNB?oc=5",
       "primary": false
     },
     {
@@ -2883,6 +2883,21 @@
       "primary": false
     },
     {
+      "id": "2b462601a94ee77a338f",
+      "leader": "saleng",
+      "date": "2026-11-08T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Cong casts aspersions on BJP’s compatibility with M’laya’s identity - The Shillong Times",
+      "summary": "Cong casts aspersions on BJP’s compatibility with M’laya’s identity The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0Z5OW1TRXdOejUwZ19DQXNVd2c2cmJyaXY3Q1FoTmlqR0FRUzFpSm9zWEFaVUo5ZnhJejlaaV80MmdudGw0djJYWVR3Uzhscm1iTkxEcGZpV2w4SUg0TlFxOFUwR3N2bERhX1dLVGNxSy1LdGFZYkdsRWhub2FERFFJUUJKRXFxZE43eXJRTmFVZUlkTzM0X0x3LVBrU05IeUtHazJEcDU?oc=5",
+      "primary": false
+    },
+    {
       "id": "33a54f14bf9f7de085d1",
       "leader": "saleng",
       "date": "2026-11-08T02:07:05+00:00",
@@ -2895,21 +2910,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnM0WTJtaVFnUmttLV83TFVXaHBQaV8wektzMHlvOHVBcU14THlYTzRCWnFUa1NFcDFnbjVrdC1DbktqY1hGcFgzeTA3OFdmVE00SmRfZ2Q4RkxPYTFITkR3QUFnemJ3cmRpSG9OZFV6S2JqLXBqUXl1U0ZqNE1tX09qcjl3SUhkT1gyRzdEVm5odkQ4QlNINGVwRjNWdw?oc=5",
-      "primary": false
-    },
-    {
-      "id": "2b462601a94ee77a338f",
-      "leader": "saleng",
-      "date": "2026-11-08T02:04:17+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Cong casts aspersions on BJP’s compatibility with M’laya’s identity - The Shillong Times",
-      "summary": "Cong casts aspersions on BJP’s compatibility with M’laya’s identity The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0Z5OW1TRXdOejUwZ19DQXNVd2c2cmJyaXY3Q1FoTmlqR0FRUzFpSm9zWEFaVUo5ZnhJejlaaV80MmdudGw0djJYWVR3Uzhscm1iTkxEcGZpV2w4SUg0TlFxOFUwR3N2bERhX1dLVGNxSy1LdGFZYkdsRWhub2FERFFJUUJKRXFxZE43eXJRTmFVZUlkTzM0X0x3LVBrU05IeUtHazJEcDU?oc=5",
       "primary": false
     },
     {
