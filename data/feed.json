@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-04T01:09:37.765259+00:00",
+  "generated_at": "2026-12-04T11:30:52.148544+00:00",
   "status": "updated",
   "items": [
+    {
+      "id": "86458d6eaeafbc16e6de",
+      "leader": "mukul",
+      "date": "2026-12-04T03:59:13+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "BJP-o napnasigiparang bang·kuenga ine Hek a·kanga - The Shillong Times",
+      "summary": "BJP-o napnasigiparang bang·kuenga ine Hek a·kanga The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdC0yN0N0UzhpcFNsbG1HTGNLekttZU5aVHhjVVU3X1BaM2pXdGhld1JWMC1KWWV6R3RjeHdINkNwR0d3Z0w4MEx3LWh0V3FMRnJQSnhLYk1hTjVIM1ZoSS01SkZsTDNGWWpwcjQ3VndHdmVsVUN0NzVhVU56eGNVUWJiZjhORlg1RUZxQjBCNXBfZmp2eE45ZnN1bVpRNUtGY1E?oc=5",
+      "primary": false
+    },
     {
       "id": "bf888f7d60c772491984",
       "leader": "bernard",
@@ -7479,21 +7494,6 @@
       "source_domain": "highlandpost.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zVFE3clZHajRLeW1XbmpHeVhPckcwMlplbkZycDFzTl8zMHpOSzJ2RG1ib1AwLUYxRjlYeGl6ZlVOMjU4bjB0OWlPTl90TFdlLVNpOE8wOEp1QTRkdTJSbmJneFdJTGN0bHdncU5zbUpZR3JhTkp4Q2s0V3p3QQ?oc=5",
-      "primary": false
-    },
-    {
-      "id": "b4b5047359853f37fc89",
-      "leader": "bernard",
-      "date": "2026-09-06T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Assam: 180 ml and 375 ml liquor bottles to return to bars, restaurants - NE NOW",
-      "summary": "Assam: 180 ml and 375 ml liquor bottles to return to bars, restaurants NE NOW",
-      "source": "Northeast Now",
-      "reported_source": "NE NOW",
-      "source_domain": "nenow.in",
-      "source_tier": "Regional / national media",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ0IzM0xtQnp5aWpncFphRlowQXliSWRWMEtET1A5WXF6eTVNNEN0eEh0cW52ZDNIYlNsNWNCeTl5SFJWZGxzNkVaSDh6czdGMVVERGtMd2lJdHhZNXBaNGxiTWtfbGxzWml0RHh0WGxQdExLT1ZHNXd4U0lBLXBMSHlONGRJX0dHdDQ5a05Nd3dLclJvOHlMeXJ1MDRoMHhSNUE?oc=5",
       "primary": false
     }
   ]
