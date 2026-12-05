@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-05T04:23:21.051225+00:00",
+  "generated_at": "2026-12-05T07:57:03.049928+00:00",
   "status": "updated",
   "items": [
+    {
+      "id": "0c4d628ab80f81131e5c",
+      "leader": "ardent",
+      "date": "2026-12-04T19:57:54+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "VPP-led inspection team finds 9 water sources - Meghalaya Monitor",
+      "summary": "VPP-led inspection team finds 9 water sources Meghalaya Monitor",
+      "source": "Meghalaya Monitor",
+      "reported_source": "Meghalaya Monitor",
+      "source_domain": "meghalayamonitor.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFY2M2ppV3ZkZnMzdzRvQ1RUU0x2cXV3Sm8ydmVFTnZncjBSbUhMVV9qMnd2T20yb2ZQRlpOWUZwT2Z2clYtVHpudVNCa095R3BOckt1Mzh1N29wbnp6S3lLODBfTFFPbnNkUTE0cmJTYU9FUGJEOTA3N0h5MjdPXw?oc=5",
+      "primary": false
+    },
+    {
+      "id": "31352b4ea32472f3d8c3",
+      "leader": "ardent",
+      "date": "2026-12-04T19:55:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "VPP set to join anti-ropeway agitation - The Shillong Times",
+      "summary": "VPP set to join anti-ropeway agitation The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd183U2VyNG9hLTBsUzRIUjJEYWppdXE5eC1zV0J1WXBFdmx3ZV9VTkVIYUxXbWc0XzBscEtKLTVZRXZtcmI3VzNYN21taE92dUtTZWtuR0xiMFRSbkc4RF9PdW1CR3pxOHMwRnlzTlZWQWFTSnhuSm5oVzNEaEZqdi1yYWpkZw?oc=5",
+      "primary": false
+    },
     {
       "id": "86458d6eaeafbc16e6de",
       "leader": "mukul",
@@ -285,21 +315,6 @@
       "source_domain": "nenow.in",
       "source_tier": "Regional / national media",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlMlF4VTlWRjlMUmhwN01qUmw2MlNBYjEzUkI1XzA4elJ2Sy1pMFQwVWJneVFtTXNvVHlyTDRmWTVRcjVLM20yLU1Id09nc2xvZlM1R1p4RHNoajVWTC1admFtZG5ieGZsSXdsOFBIdWpCdWQyeHN6UA?oc=5",
-      "primary": false
-    },
-    {
-      "id": "5ca6a037ce0798be0b91",
-      "leader": "bernard",
-      "date": "2026-11-30T07:52:58+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "BJP disowns Bernard Marak on gospel concert RTI query - Meghalaya Monitor",
-      "summary": "BJP disowns Bernard Marak on gospel concert RTI query Meghalaya Monitor",
-      "source": "Meghalaya Monitor",
-      "reported_source": "Meghalaya Monitor",
-      "source_domain": "meghalayamonitor.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR0NQQ3BSMDlvV1E3Rkc4aGR4Q3hEYktiR1dkMUZ2ZjY4OEVPcmZ0NGJpd0FKOXBYUFY0ZE83Q3haMEp2dzJhemdsR2ZKSm5BT0xsUWsyemFDdlYxTU5KaGttVnh6dnh5RkZBRW9oT3h6T0N0UXdFd1ctUmoteXFtNnlUbFl1YkFMdDcw?oc=5",
       "primary": false
     },
     {
@@ -1110,6 +1125,21 @@
       "source_domain": "meghalayamonitor.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbTRmaDdwSVVfM3hGU3RWRkUyQmF5ZnRUSVlpaXpOVUZhSWhHdnQwU1Z6dlUzTHZ2QjhDZDlINkpDZ3RubFdhQkFIbWJEc0hBYTBCZWZqdDNtV2g0YnZ5cjBDZ2xYUndjbGdwZDZtcHN5NmhmUVZsUXBGYXA3QlZBVER6T0hMNTRGdUEw?oc=5",
+      "primary": false
+    },
+    {
+      "id": "5ca6a037ce0798be0b91",
+      "leader": "bernard",
+      "date": "2026-11-21T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "BJP disowns Bernard Marak on gospel concert RTI query - Meghalaya Monitor",
+      "summary": "BJP disowns Bernard Marak on gospel concert RTI query Meghalaya Monitor",
+      "source": "Meghalaya Monitor",
+      "reported_source": "Meghalaya Monitor",
+      "source_domain": "meghalayamonitor.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR0NQQ3BSMDlvV1E3Rkc4aGR4Q3hEYktiR1dkMUZ2ZjY4OEVPcmZ0NGJpd0FKOXBYUFY0ZE83Q3haMEp2dzJhemdsR2ZKSm5BT0xsUWsyemFDdlYxTU5KaGttVnh6dnh5RkZBRW9oT3h6T0N0UXdFd1ctUmoteXFtNnlUbFl1YkFMdDcw?oc=5",
       "primary": false
     },
     {
@@ -7464,36 +7494,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaUx3Qnk1dkVQdmVjWEJhVEw0UVdiOWlpUzFjN2hJRTNkMWV0Wlp0b0tvY1VTdGRBdmhVdlA0YV9fRndHbHlCb0kwZjVsOUp0b2RueHdSYl9uVUx2eURMN05DanhFaXFTUVlueHhxemR3cjBuU1ZZYTZkbWlnMTFpWEY3RXZRYmc?oc=5",
-      "primary": false
-    },
-    {
-      "id": "7a0f30ee425899cb7b44",
-      "leader": "ardent",
-      "date": "2026-09-10T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Meghalaya has fallen into debt trap, says VPP chief - The Shillong Times",
-      "summary": "Meghalaya has fallen into debt trap, says VPP chief The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZEpBVzJpOWs0SmFZakpTbXdMT0tlbnE3dW5FSk93cVJzbnFsY3JJZHUzSnJmSzE5cUNXcUxpUDNSTXludmhSOXh5bi1VcWVrM2EwZ3V1djJxNHVVTXpCNUxOd1k4SGtxX3RUT2JReXFCLVI2czVKOEU0eU9NS3VLZEVuSFZ6eWdrZVZxREVfQjVacGluMmc?oc=5",
-      "primary": false
-    },
-    {
-      "id": "b335f85c13b57e788557",
-      "leader": "ardent",
-      "date": "2026-09-10T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "BJP agenda is to eliminate regional parties: VPP - Highland Post",
-      "summary": "BJP agenda is to eliminate regional parties: VPP Highland Post",
-      "source": "Highland Post",
-      "reported_source": "Highland Post",
-      "source_domain": "highlandpost.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zVFE3clZHajRLeW1XbmpHeVhPckcwMlplbkZycDFzTl8zMHpOSzJ2RG1ib1AwLUYxRjlYeGl6ZlVOMjU4bjB0OWlPTl90TFdlLVNpOE8wOEp1QTRkdTJSbmJneFdJTGN0bHdncU5zbUpZR3JhTkp4Q2s0V3p3QQ?oc=5",
       "primary": false
     }
   ]
