@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:13:59.676370+00:00",
+  "generated_at": "2026-12-07T08:26:05.639348+00:00",
   "status": "updated",
   "items": [
     {
@@ -155,7 +155,7 @@
     {
       "id": "e7a4e929e2f18c9d023a",
       "leader": "ardent",
-      "date": "2026-12-05T18:57:59+00:00",
+      "date": "2026-12-05T18:58:13+00:00",
       "type": "news",
       "category": "News",
       "title": "VPP calls solidarity gathering on Monday to support anti-ropeway group - Meghalaya Monitor",
@@ -255,21 +255,6 @@
       "source_domain": "meghalaya.gov.in",
       "source_tier": "Official / institutional",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwaE5hQUhpRTdueFJMOWw1NUlnc2FZbG5NNjY3a2doQzZjcUJBV2NUWnRhZmxRbVprRkJib0tTWHdDWk9Sc1NpeVFDbFZKZFItaFoycU84NHU2LVgxU0VWNVBNcld6ZjhYQzVxSVZJVUZfakU?oc=5",
-      "primary": true
-    },
-    {
-      "id": "33d2f944a97c983c0363",
-      "leader": "ardent",
-      "date": "2026-12-04T11:38:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Members of Meghalaya Legislative Assembly - Meghalaya Government Portal",
-      "summary": "Members of Meghalaya Legislative Assembly Meghalaya Government Portal",
-      "source": "Government of Meghalaya",
-      "reported_source": "Meghalaya Government Portal",
-      "source_domain": "meghalaya.gov.in",
-      "source_tier": "Official / institutional",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GOG9oNFhuLWVoRDg0WWM0YjdMYmM4d2lqM3QxNko3YWZSNEZSaUlPdGJ2Y0ptMUdnalMyNU81RlZzcGNUVzQzb1NVZmZUR0dibzhz?oc=5",
       "primary": true
     },
     {
@@ -7494,6 +7479,21 @@
       "source_domain": "nenow.in",
       "source_tier": "Regional / national media",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUzlNZjJlQkRSWjYxTnltYTM3MGlvQjNnem1fVjItQ1dLcGMxajUzWmVZaEFEUm4xU3hQNzB6Z0dGUzdpdFFZU3p3elQ0Tm9lZzlZSEtqeHhBZm05UlhjT0hyaUhXR3NYZWk2RzdXcllDUG9UQVV6R2R4emVNUW5OSGNxVEs?oc=5",
+      "primary": false
+    },
+    {
+      "id": "6b6c13fd6061832d0c81",
+      "leader": "ardent",
+      "date": "2026-09-20T07:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "MDA Govt creating groupism among officers: VPP - Highland Post",
+      "summary": "MDA Govt creating groupism among officers: VPP Highland Post",
+      "source": "Highland Post",
+      "reported_source": "Highland Post",
+      "source_domain": "highlandpost.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0R1BmT1AzWVRSaE9RUWtSSlNJVnoxYlNEX2Y4cVVwaUh2eEVkX0VaazZfRks5UGg1aW1YSGxKbkNXcU9RNTNWNUJWU2toa2RLWnNNdm93cEl2YXdvc085YVBwNnBvZHBtdU4tVVV5NlM5QWU2WkE3LVhQNA?oc=5",
       "primary": false
     }
   ]
