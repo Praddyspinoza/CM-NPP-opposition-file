@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-08T08:10:25.423829+00:00",
+  "generated_at": "2026-12-08T10:59:37.063311+00:00",
   "status": "updated",
   "items": [
+    {
+      "id": "e8d71b97a6caa2bc73a4",
+      "leader": "ardent",
+      "date": "2026-12-08T06:51:17+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Meghalaya textbook cash transfer: Education Secy says CM and Minister decided in his absence, Minister says it was a collective decision - India Today NE",
+      "summary": "Meghalaya textbook cash transfer: Education Secy says CM and Minister decided in his absence, Minister says it was a collective decision India Today NE",
+      "source": "India Today NE",
+      "reported_source": "India Today NE",
+      "source_domain": "indiatodayne.in",
+      "source_tier": "Regional / national media",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVUZERVJ6SS1fVUNrcDdQckU4cDJDRmtjT1RtRkYtX3VZdEhYUEprRkRmSGQyRGEwYl9fc1NWUlAtUDFOV1pxOVJYMDFwRHpxaVMwUWVVOFNlbkU0eWo3RWV0cG1ZRDRaQlZUSlNCdzM3am9KS3YzX2pMYXZoTGRON1NqMUxvd3lCS0RFV2FXLXo4WmZHUjFOU19hOG5YR3gtVTJiRlBTVkk2bU41UnhCdnpEV3pFWnV1eGN5YVRHd1c5Uzd4WXBuMDRnd2kzRGpEc21WNzlaOWNGbjhHem9vTlpyTl9Fakc0bjFueUF0UTBOQzZQWXA1aEZFMko4UU4xTzVzTzNNRGJlYzRKcE9xbUFuN3hOeklUQ1FBM3ZSR1VSR0E?oc=5",
+      "primary": false
+    },
     {
       "id": "e1c9e042b8081537a132",
       "leader": "ardent",
@@ -7483,21 +7498,6 @@
       "source_tier": "Official / institutional",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGZfeGd6YmhWTEFiQWFYRDNpa1piaDBrX2ZlYTh4bkRoSUVndG52cG83NlhvOVBkOXVxX19uSk5CcXg5TlQwdlI0U2dNUF82MW5fbk5xaGk1NkRPV3E5TThRNHJjVy1JVllTcGF0UHo3X3UwdUZBUGc2eDlGOEp3TzNENkFXVnFpUGhPMEtqdFJBU3lQ?oc=5",
       "primary": true
-    },
-    {
-      "id": "76caaf7bc4cf8660fc58",
-      "leader": "saleng",
-      "date": "2026-09-25T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "MLAs’ break with UDP sign of trust deficit in NPP Govt: Saleng - Highland Post",
-      "summary": "MLAs’ break with UDP sign of trust deficit in NPP Govt: Saleng Highland Post",
-      "source": "Highland Post",
-      "reported_source": "Highland Post",
-      "source_domain": "highlandpost.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSGQtU2dTUkhKVlFlZjJ1WUxvaXlGb09xaWZHd3ZHRng0YmNYMnpIQ3RhaW5ENnNiRXR4RzdxTWNjZE9YeXhzREdMVjFHY0RNX080Z29TeUwxMmxCbjdwbXVLbldFRkJoZjVZQUNUcFBYV0lHMDZaZzR6UnNDUTVXQXRkWGpMMFhRNHNZWG5TNA?oc=5",
-      "primary": false
     }
   ]
 }
