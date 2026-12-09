@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-08T10:59:37.063311+00:00",
+  "generated_at": "2026-12-09T07:39:33.897832+00:00",
   "status": "updated",
   "items": [
+    {
+      "id": "e2320991d8e842752fd0",
+      "leader": "bernard",
+      "date": "2026-12-09T04:24:56+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Constituency sualtaianiko nipilchina NGH-ni dam 10 songrang didia - The Shillong Times",
+      "summary": "Constituency sualtaianiko nipilchina NGH-ni dam 10 songrang didia The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazJnbmFad3h4ZW5pV01DcER5YU5XNWwtZlNhT3dVZGQtUlItZW9yQWRkWVZkS1ZkWGtKSXQ5amdvTk14T25tUmsyZGZqb3o5ZW82d08zaENSeS1xbGx0bnVCbDNuLUJtdl92S3I4eGhyUDVQVjRuQU9lV2NhRGhnTHg2N25ycHlwZTYtRXlmYVJEbF9MbkRHX0xfOFdXVTZQb0hTM0k4ZWIwdw?oc=5",
+      "primary": false
+    },
+    {
+      "id": "557df29103857f97e6dc",
+      "leader": "ardent",
+      "date": "2026-12-09T01:16:24+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Ropeway row: Govt hardens stand, rejects parallel audit, offers talks - The Shillong Times",
+      "summary": "Ropeway row: Govt hardens stand, rejects parallel audit, offers talks The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWEczT2JpN1BWSDNVbFFmaHpTN2NrUDBxajJyTzNhUzRoZlhoMUo1ZWhIZTUxdGtBdUR4N2UzVlhzazltUk53ZkotRjlsUDlXbW1WLUNpWEhnQ1dyaWJ0Qk1uNjJmUFZyYnAyN1RvZWNQV2owYnVMakFCV2trbHRMMWJGUXlZakZ4NlpFTTY3S1pWQVczeFFGR0oxV2czYTJuWGtaME01Qk90Skk?oc=5",
+      "primary": false
+    },
+    {
+      "id": "fc8a1850391582fd54bc",
+      "leader": "bernard",
+      "date": "2026-12-09T00:59:49+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "10 villages in NGH call for review of recent delimitation - The Shillong Times",
+      "summary": "10 villages in NGH call for review of recent delimitation The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUEpEN1czRjI1OTFFRjZZSWZONTFPYTFpM01qYTZfaTZhbEIwSjlfdDZDSVZlSGtwT0I4bHRBcHRIa1M3WjRWVGRhT1hDOFBZOExyUERIeW1QemlNVEJlak8xNXFzYWw5QW1kVTcwdG5Hcl9DN0NIa3M0NF9rUk0yVVJrbkZQaHVGb1F5WlFNQ09yS1hYbnAyMG90d1I4Y0k?oc=5",
+      "primary": false
+    },
+    {
+      "id": "72490238eee6eecab4e0",
+      "leader": "mukul",
+      "date": "2026-12-09T00:59:30+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "From Our Correspondent - The Shillong Times",
+      "summary": "From Our Correspondent The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zTmZxU1k0SEJRTEs5MThucTBwclpHaEhBNkVYbHhLRUpsSmZpY2tuVTFfbnJnTDRVV0JzUXdOR1B1Wmd0TmJFWkIzZ2pkb0NMc2dtNnlBeU0wTlluV3V2N3NyN2lMbENSazZUcDZ0cEdTVWJpM1kyaQ?oc=5",
+      "primary": false
+    },
     {
       "id": "e8d71b97a6caa2bc73a4",
       "leader": "ardent",
@@ -45,6 +105,21 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT0Rlak4tendxcWZGdk04dHNObHpsbGdBc21YMkpqNGZKX3RYVEI2cmE1YWN3T2l6dnZ5czZBZUh5V0tXT0hpLWVfWkdkRDBCYVhDWkw5NDFvVVNoajZ2VVdCZXJKUDJrX05COFlTNml4SldsUHBqcG5pLTUxeHo3QWM1aGZNY3UxSFk1a1pWc09ER2Qydl9BUXh2bjhHaDdpeFFxQUI5ZklkbjlxYkhNSkZvcmhNRTlqSXF2eUJhRk43Zw?oc=5",
+      "primary": false
+    },
+    {
+      "id": "006880c58826f0b07cdd",
+      "leader": "mukul",
+      "date": "2026-12-08T02:35:45+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Meghalaya Assembly to hold special session on December 9 over 132nd Amendment Bill - NENow.in",
+      "summary": "Meghalaya Assembly to hold special session on December 9 over 132nd Amendment Bill NENow.in",
+      "source": "Northeast Now",
+      "reported_source": "NENow.in",
+      "source_domain": "nenow.in",
+      "source_tier": "Regional / national media",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNG5SSzB5Y1BKOURSVWloMnE3dWJHUXVmQ2t2QXJPaTFEUGY5ZFdJSC1yWVNwSmdGaFM4TG9zckdFZ1NvVlBPc2o4eHhNUEx3UDVpRF9DT0dfSTRiTHAxcnFOVHhQRzNaV1ZFTm5hZHdlOVJSS0dvNU9wS3d6MEpTdTY3VnBTaDV5QkF0Zlh5MElhME8zcVYtUVl2UGpyLXBnWXphWHVBZTlzdnJGMWExZ3lKRUlMWnk1Y3VFdXRHcHJ6Zk5EeWExYkp30gHKAUFVX3lxTE80blJLMHljUEo5RFJVaWgycTd1YkdRdWZDa3ZBck9pMURQZjlkV0lILXJZU3BKZ0ZoUzhMb3NyR0VnU29WUE9zajh4eE1QTHdQNWlEX0NPR19JNGJMcDFycU5UeFBHM1pXVkVObmFkd2U5UlJLR281T3BLd3owSlN1NjdWcFNoNXlCQXRmWHkwSWEwTzNxVi1RWXZQanItcGdZemFYdUFlOXN2ckYxYTFneUpFSUxaeTVjdUV1dEdwcnpmTkR5YTFiSnc?oc=5",
       "primary": false
     },
     {
@@ -95,7 +170,7 @@
     {
       "id": "3bfc14d9fa23e905113c",
       "leader": "ardent",
-      "date": "2026-12-07T15:17:19+00:00",
+      "date": "2026-12-07T15:29:33+00:00",
       "type": "news",
       "category": "News",
       "title": "Entire Shillong ropeway plateau non-negotiable: Ardent - Meghalaya Monitor",
@@ -258,6 +333,21 @@
       "primary": false
     },
     {
+      "id": "36bba5a2ba0163f8351c",
+      "leader": "mukul",
+      "date": "2026-12-06T00:51:17+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "By Our Reporter - The Shillong Times",
+      "summary": "By Our Reporter The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zN3NjZXRibHF5T0Vna2xEY2xoZWpPYkdvczRTY3Z1V285Um56ZVYtVTVtcG9NRVdsMlV2bF9nZnRnNVdpOGlvWWkzMC1tY0RzckhNdzNzWndWXzU2MnhpdEIyaDNXcnBSemllWlU4SXU?oc=5",
+      "primary": false
+    },
+    {
       "id": "6852fa906a0c2e652798",
       "leader": "ardent",
       "date": "2026-12-06T00:40:47+00:00",
@@ -346,21 +436,6 @@
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd183U2VyNG9hLTBsUzRIUjJEYWppdXE5eC1zV0J1WXBFdmx3ZV9VTkVIYUxXbWc0XzBscEtKLTVZRXZtcmI3VzNYN21taE92dUtTZWtuR0xiMFRSbkc4RF9PdW1CR3pxOHMwRnlzTlZWQWFTSnhuSm5oVzNEaEZqdi1yYWpkZw?oc=5",
       "primary": false
-    },
-    {
-      "id": "7632ad4775481e48f4ee",
-      "leader": "mukul",
-      "date": "2026-12-04T11:38:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Members of Meghalaya Legislative Assembly - Meghalaya Government Portal",
-      "summary": "Members of Meghalaya Legislative Assembly Meghalaya Government Portal",
-      "source": "Government of Meghalaya",
-      "reported_source": "Meghalaya Government Portal",
-      "source_domain": "meghalaya.gov.in",
-      "source_tier": "Official / institutional",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Wc1hJMVI0blQ2WEhMaHIxUjIxeUlxOHd3azRfWW9hX1JNN0hpb1BhLTdWMEFGVS1IbmJkaDJrMDZQVlNzUkpuQnh5RTFRSVhBRGk3ZWJreU9BWHB5T2djWVhn?oc=5",
-      "primary": true
     },
     {
       "id": "bbe5d99ff8c4a83453c4",
@@ -993,6 +1068,21 @@
       "primary": true
     },
     {
+      "id": "54deaf4d18cbbd8bb4e4",
+      "leader": "bernard",
+      "date": "2026-11-24T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Bernard asks if there is money laundering angle, says his RTI was not against Church - Highland Post",
+      "summary": "Bernard asks if there is money laundering angle, says his RTI was not against Church Highland Post",
+      "source": "Highland Post",
+      "reported_source": "Highland Post",
+      "source_domain": "highlandpost.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGIyTHNNUHJLLUExTVFGT0FUS0o0UlRjNnlVaXptZlJBcjY2azgtMzZIWFQ0bUd2NERwRXNKem1YMEF2aThsNGV1WWFoR215UGR4cDhOZ2hNX1lFNThHUklnd1prMnJtZGtzQU1aU3ZmLXFKQzZBV1plY1VZQWFoanhQSUV4SmxRb0hJbnBJZGZwbV9SMjd1OEZzR3lGZWI2OVpleTFRaFRVQjF2Nmc?oc=5",
+      "primary": false
+    },
+    {
       "id": "8b0d0e21485dfdf6d05a",
       "leader": "bernard",
       "date": "2026-11-24T03:53:21+00:00",
@@ -1050,21 +1140,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2Y2R01TYXVuVEZ2b0RzUmRoTmxLZHVNbjFUbGQtMWF6NzJfTXJFTFZnd0tvQkZTNGlFNnE3bW5tWWZYRFdyeHh6QzZWeGJfZjA1Ml9kTWxpbGhIUzgtQmFYbUw4alVYNVhmaFNZbGVDamIzRU12R2lJaEowVVZSSGFUYWlNLXBLemdRWHdndzdRWF9FYmdmUi1GTTloTnNqRFp1SXZOZnBnekpXSGhUOE1Wbw?oc=5",
-      "primary": false
-    },
-    {
-      "id": "54deaf4d18cbbd8bb4e4",
-      "leader": "bernard",
-      "date": "2026-11-24T02:34:16+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Bernard asks if there is money laundering angle, says his RTI was not against Church - Highland Post",
-      "summary": "Bernard asks if there is money laundering angle, says his RTI was not against Church Highland Post",
-      "source": "Highland Post",
-      "reported_source": "Highland Post",
-      "source_domain": "highlandpost.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGIyTHNNUHJLLUExTVFGT0FUS0o0UlRjNnlVaXptZlJBcjY2azgtMzZIWFQ0bUd2NERwRXNKem1YMEF2aThsNGV1WWFoR215UGR4cDhOZ2hNX1lFNThHUklnd1prMnJtZGtzQU1aU3ZmLXFKQzZBV1plY1VZQWFoanhQSUV4SmxRb0hJbnBJZGZwbV9SMjd1OEZzR3lGZWI2OVpleTFRaFRVQjF2Nmc?oc=5",
       "primary": false
     },
     {
@@ -7426,78 +7501,6 @@
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVUlfSWNQRUlNRnRaNmJWWXhGY1dVVTl4UklGMS0wQU9TTXJyQnkwQTRXbTFydmJIVHZIUzk1WUN5VkU0WHhlY3ZkU3RxaUdGM3lIMEpaanRrWHcxOE1TZlpic0NBRU9VOTUtOUExZ3pMbjU4M2hPbnpDMFJDbmdTdWp2RGp4RE9xQU9kMmc0YzVDRmNxV1VwdVBhZlhBUi1WVndKS3JGUVFGUzd3MmE3MFV3MEpURmZEWjNCbnpXR0RrSmV3Z2dhLWNCYmRvRWs?oc=5",
       "primary": false
-    },
-    {
-      "id": "d1d104b27ded6a2c5804",
-      "leader": "saleng",
-      "date": "2026-09-28T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "BJP may not heed Meghalaya, NE views on FCRA, feels Saleng - The Shillong Times",
-      "summary": "BJP may not heed Meghalaya, NE views on FCRA, feels Saleng The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTXlEZG9MM0F3d3JpbWRqZjJPZDg4MFpROWIxT3ZNR0N2WHprR3BBZ3pCNHU2LU9KU0JFTzhiaXhKTlVRQk1kbjlDTDEyM29TS0ZuSzB4R1BZSUlHdllJQ2pqVy1sajJ6cjRHN2VORFlRbm96YktaYzlqelNOaVZHaVptWV9OaXFya2o0X0dxRmlMSnRqSWJCanRKdHFuZw?oc=5",
-      "primary": false
-    },
-    {
-      "id": "d59a106ed83bfdc9d873",
-      "leader": "saleng",
-      "date": "2026-09-28T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Tura MP pins blame on govt for August unrest - The Shillong Times",
-      "summary": "Tura MP pins blame on govt for August unrest The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUk54Wll1M0x3NjVpRF9YSmlFSUdzSDA5MWEtSi0wSlRyd3NVX3JOYnhVWG9Fdjh0ZktnbkgtZFgtdzk3djVTVU11ZjNmQ0RfcHRTLW9CZWxXalJQa1VlOUFyOU9Rc0pyV2I5S2luUjVDUUNmQ2F2SDROQW9mU1puSllmR01YUVp0N0U3RVdR?oc=5",
-      "primary": false
-    },
-    {
-      "id": "seed-1",
-      "leader": "ardent",
-      "date": "2026-09-26T13:33:00+05:30",
-      "type": "news",
-      "category": "Security",
-      "title": "Basaiawmoit says he declined police security cover",
-      "summary": "UNI reported that Ardent Miller Basaiawmoit said he had declined a Meghalaya Police offer of security cover after being informed of an alleged threat.",
-      "source": "UNI India",
-      "url": "https://www.uniindia.com/east-india/security-meghalaya-basaiawmoit/193833",
-      "primary": false
-    },
-    {
-      "id": "f4c54408552222888419",
-      "leader": "ardent",
-      "date": "2026-09-26T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Threat to VPP chief’s life, Police offer Y security; Ardent says ‘Not Scared Of Dying’ - Highland Post",
-      "summary": "Threat to VPP chief’s life, Police offer Y security; Ardent says ‘Not Scared Of Dying’ Highland Post",
-      "source": "Highland Post",
-      "reported_source": "Highland Post",
-      "source_domain": "highlandpost.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUFJVTRtU29DalNvTWlnRGViWEhQLWJ4ekJTQ0RzVlVXN1NGQU5OcUxkQVNtNDdyNWZia3h2UmliT25ZSFExNnZGVmdCR3B5dF95S3pENnRfSzRaMHV3eGVreTZobnNSN3lUYXF2dExQN1hwOW91c1R5czJ1QjJvTUNBMnVOVzZrbHc0elB4Ql9Nc1pzcVZxOEExWkpGRmExLUhqbXdQQkxjbjA?oc=5",
-      "primary": false
-    },
-    {
-      "id": "63e10e5d2db03291c7f6",
-      "leader": "mukul",
-      "date": "2026-09-26T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "PAPER-I @@o@ - Meghalaya Public Service Commission",
-      "summary": "PAPER-I @@o@ Meghalaya Public Service Commission",
-      "source": "Government of Meghalaya",
-      "reported_source": "Meghalaya Public Service Commission",
-      "source_domain": "meghalaya.gov.in",
-      "source_tier": "Official / institutional",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGZfeGd6YmhWTEFiQWFYRDNpa1piaDBrX2ZlYTh4bkRoSUVndG52cG83NlhvOVBkOXVxX19uSk5CcXg5TlQwdlI0U2dNUF82MW5fbk5xaGk1NkRPV3E5TThRNHJjVy1JVllTcGF0UHo3X3UwdUZBUGc2eDlGOEp3TzNENkFXVnFpUGhPMEtqdFJBU3lQ?oc=5",
-      "primary": true
     }
   ]
 }
