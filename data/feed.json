@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:39:33.897832+00:00",
+  "generated_at": "2026-12-09T11:36:18.081061+00:00",
   "status": "updated",
   "items": [
     {
@@ -465,21 +465,6 @@
       "source_domain": "meghalaya.gov.in",
       "source_tier": "Official / institutional",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QaEJFOUxqUUY2S3JYYUlMLWZ5Umt6ZFdhYUR4SUZQWVl3RFg5cml4NWl1SHdSaDVNQlZfWTE5TWh3aWsxTGFOTGw4VQ?oc=5",
-      "primary": true
-    },
-    {
-      "id": "154e27bfe685e6447b34",
-      "leader": "saleng",
-      "date": "2026-12-04T11:38:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Members of Parliament - Meghalaya Government Portal",
-      "summary": "Members of Parliament Meghalaya Government Portal",
-      "source": "Government of Meghalaya",
-      "reported_source": "Meghalaya Government Portal",
-      "source_domain": "meghalaya.gov.in",
-      "source_tier": "Official / institutional",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUSGlhY0Y1amV6UEpuSTQyX2VSeHVUMHBjMmp2MC10WURXV0RidDZLQjlxWnV4NkZjY1ZtcVk5NW0tMy1TbTVrZmJpZ0s5X1NlVUJubXVoN29mRjJwX2Z3?oc=5",
       "primary": true
     },
     {
@@ -7500,6 +7485,21 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVUlfSWNQRUlNRnRaNmJWWXhGY1dVVTl4UklGMS0wQU9TTXJyQnkwQTRXbTFydmJIVHZIUzk1WUN5VkU0WHhlY3ZkU3RxaUdGM3lIMEpaanRrWHcxOE1TZlpic0NBRU9VOTUtOUExZ3pMbjU4M2hPbnpDMFJDbmdTdWp2RGp4RE9xQU9kMmc0YzVDRmNxV1VwdVBhZlhBUi1WVndKS3JGUVFGUzd3MmE3MFV3MEpURmZEWjNCbnpXR0RrSmV3Z2dhLWNCYmRvRWs?oc=5",
+      "primary": false
+    },
+    {
+      "id": "d1d104b27ded6a2c5804",
+      "leader": "saleng",
+      "date": "2026-09-28T07:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "BJP may not heed Meghalaya, NE views on FCRA, feels Saleng - The Shillong Times",
+      "summary": "BJP may not heed Meghalaya, NE views on FCRA, feels Saleng The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTXlEZG9MM0F3d3JpbWRqZjJPZDg4MFpROWIxT3ZNR0N2WHprR3BBZ3pCNHU2LU9KU0JFTzhiaXhKTlVRQk1kbjlDTDEyM29TS0ZuSzB4R1BZSUlHdllJQ2pqVy1sajJ6cjRHN2VORFlRbm96YktaYzlqelNOaVZHaVptWV9OaXFya2o0X0dxRmlMSnRqSWJCanRKdHFuZw?oc=5",
       "primary": false
     }
   ]
