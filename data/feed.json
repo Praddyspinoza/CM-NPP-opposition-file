@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:15:43.309577+00:00",
+  "generated_at": "2026-12-10T14:33:38.502541+00:00",
   "status": "updated",
   "items": [
     {
@@ -105,6 +105,21 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNjB2b0FZaktORG5DcXpVYVB4dFJsUE1YbXBtZkZNNjFuZVFUeVhXUl9CWGUtSW81WUxMdld4c1J3YTItN0swWHAzbXVQemUwUDBOTmU2M3NkS243T0hqcjRIWHIxbmJYMFVpcGl6Nm9IVkpEbUlxRVJvZFhJZ0hwaFJwZERpRU1KTEFCelB5TFRNVGowNDdScDJ3?oc=5",
+      "primary": false
+    },
+    {
+      "id": "1a24627b68b672d129c3",
+      "leader": "mukul",
+      "date": "2026-12-10T01:06:03+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Give 50% tickets to women: Mehtab challenges VPP - The Shillong Times",
+      "summary": "Give 50% tickets to women: Mehtab challenges VPP The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1FvdHZEbDg5WE9STldibUhhdnVJbzRxSVE1MS0yaEluYjhXeVhtNm5XTzlfaVlMVXl6UWdVZWFraTNIbTRKZFhvZDhBM29oWDZuM0p3MUs0eHAwUmZJUlJDWldnQ3JsLTRxVE9LTnNMN3ZqVUNNRVNoOGtiOU5yQnVERmIzUDBTc0ZpblV1SnI?oc=5",
       "primary": false
     },
     {
@@ -7485,21 +7500,6 @@
       "source_domain": "highlandpost.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY2RCT1pDOTdCZGtxYWNqTGV1Q0Zfbk83eUNYdmoxUFNrclh5OW5vSGRxRjhQc1U5TDJYbWtKU2VTdXd6VjM0aGlDQmJlZ2JIZ1lYNWM1aXhhYnpkQlhlcS02WW90NXRYQ2RtWEt3X1dSLUhTbENxTnpmcVpvcURFMnBmbU51RG8?oc=5",
-      "primary": false
-    },
-    {
-      "id": "34e7b523dc3274287ad5",
-      "leader": "ardent",
-      "date": "2026-10-05T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "VPP chief raps govt over child’s death linked to poor roads - The Shillong Times",
-      "summary": "VPP chief raps govt over child’s death linked to poor roads The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR2F2b2JMVFRzZkhaSTZ4VVRCQ3NpQzZMRF9nYkJ6NVlkcWtzNkxRaWFfd0xuSXlZUTA0MFZEb3dZZGFqa0FHdmV0dXNkQlpSMFFvMkNXT2xTWFJmQndFR1ZLSHJLRDZ5MmQ4dF9Yalg5UVE0T25DQjlodFNrcC1UYWRvNm5Penk5emFVT0lmZ29OOVlpQ2lIeGNkTEhUX244?oc=5",
       "primary": false
     }
   ]
