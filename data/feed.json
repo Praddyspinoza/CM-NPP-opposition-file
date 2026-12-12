@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:18:29.138261+00:00",
+  "generated_at": "2026-12-12T14:53:03.683998+00:00",
   "status": "updated",
   "items": [
     {
@@ -435,6 +435,21 @@
       "source_domain": "indiatodayne.in",
       "source_tier": "Regional / national media",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVUZERVJ6SS1fVUNrcDdQckU4cDJDRmtjT1RtRkYtX3VZdEhYUEprRkRmSGQyRGEwYl9fc1NWUlAtUDFOV1pxOVJYMDFwRHpxaVMwUWVVOFNlbkU0eWo3RWV0cG1ZRDRaQlZUSlNCdzM3am9KS3YzX2pMYXZoTGRON1NqMUxvd3lCS0RFV2FXLXo4WmZHUjFOU19hOG5YR3gtVTJiRlBTVkk2bU41UnhCdnpEV3pFWnV1eGN5YVRHd1c5Uzd4WXBuMDRnd2kzRGpEc21WNzlaOWNGbjhHem9vTlpyTl9Fakc0bjFueUF0UTBOQzZQWXA1aEZFMko4UU4xTzVzTzNNRGJlYzRKcE9xbUFuN3hOeklUQ1FBM3ZSR1VSR0E?oc=5",
+      "primary": false
+    },
+    {
+      "id": "841aa097f961a5e1151a",
+      "leader": "ardent",
+      "date": "2026-12-08T06:51:17+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Meghalaya textbook cash transfer: Education Secy says CM and Minister decided in his absence, Minister says it was a collective decision - India Today NE",
+      "summary": "Meghalaya textbook cash transfer: Education Secy says CM and Minister decided in his absence, Minister says it was a collective decision India Today NE",
+      "source": "India Today NE",
+      "reported_source": "India Today NE",
+      "source_domain": "indiatodayne.in",
+      "source_tier": "Regional / national media",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVUZERVJ6SS1fVUNrcDdQckU4cDJDRmtjT1RtRkYtX3VZdEhYUEprRkRmSGQyRGEwYl9fc1NWUlAtUDFOV1pxOVJYMDFwRHpxaVMwUWVVOFNlbkU0eWo3RWV0cG1ZRDRaQlZUSlNCdzM3am9KS3YzX2pMYXZoTGRON1NqMUxvd3lCS0RFV2FXLXo4WmZHUjFOU19hOG5YR3gtVTJiRlBTVkk2bU41UnhCdnpEV3pFWnV1eGN5YVRHd1c5Uzd4WXBuMDRnd2kzRGpEc21WNzlaOWNGbjhHem9vTlpyTl9Fakc0bjFueUF0UTBOQzZQWXA1aEZFMko4UU4xTzVzTzNNRGJlYzRKcE9xbUFuN3hOeklUQ1FBM3ZSR1VSR0HSAagCQVVfeXFMTWYzenlvODJPcW01a3pfQWhGcG01Tk9OZV9JWTd4dWJveU43aHlLVW9YdGNld0xRdWRwVkZyQUlGNUpCUm5IWFN4UzlTUjJ1clFlWlZJdWVqc0UzLWNyX2dRRmxhcGViVzlxTWlxdkQxdzJDRTF1VGJ1ZVFpWXVmay0wVjRXd0Q3ZjRjWUNJMS10ejR4aUZybUM1M0YwLWdMSDk3azkySzB1WHg5ZS15RFg1X0d6Z2gtUEE3cG02cy1QT2ZZZGpnT2JlNHNaOXdjbzh0cmVVUEd4YXEyS2RRM0dhRnlJd3JTUjZ4My02LWV1QXVKZExkUTZma0hrc2ZSLTdNenFNVTVOOGxjcDJSdkFrVzd5Mi1YVVd3WXhCdEFESU5rU2tvcFk?oc=5",
       "primary": false
     },
     {
@@ -7485,21 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRGZoUmViVEUyd0Y4alVfRjJFREVDMU9RYUNvNlQxOUNxQUFaVXJkaFBKbkVXLUNoU2Fna01hb0F3dzFoMGJ5ODdtM2F5S1Vva0xzbVlzdU5rclAzbWkzVmU3X2dpeUNiUmRMZDRsbkFDZlJieDF1Ymx4U0Zna3FocHVKVHh5ZGZwQThTb21yanJIUjRINXVCbnUwY19TSEdIaTQtMGVJTUNJNUMtaEE?oc=5",
-      "primary": false
-    },
-    {
-      "id": "dbecf09d72f29ae96d88",
-      "leader": "saleng",
-      "date": "2026-10-06T00:28:57+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "By Our Reporter - The Shillong Times",
-      "summary": "By Our Reporter The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2SjBMM0RkOFhrZWZmSDRjeTY3T0huQVN1ZW9naHhqTklOVTE5OTF1LWtJTG5CR1lRZ0Q2MnZVZHBUOFBib1o4bGcwX2ZvTkVNWWhYUXdheUVIajFlUW1mVlpzSXI1RHRITDYzZUJfNk0?oc=5",
       "primary": false
     }
   ]
