@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-13T09:59:09.544934+00:00",
+  "generated_at": "2026-12-13T13:33:29.271150+00:00",
   "status": "updated",
   "items": [
+    {
+      "id": "346ac601db3f0b6a45d4",
+      "leader": "ardent",
+      "date": "2026-12-13T10:41:42+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Beyond debate, 33% women’s reservation must be implemented - Meghalaya Monitor",
+      "summary": "Beyond debate, 33% women’s reservation must be implemented Meghalaya Monitor",
+      "source": "Meghalaya Monitor",
+      "reported_source": "Meghalaya Monitor",
+      "source_domain": "meghalayamonitor.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTk1kbWNEbHo2ZExoN0k4dkZxSWQxa2Izc3JvZlNwaU9BOTN0WHpubVVTU3ZPV3M0MjJBZ2FpTVlWT18xYW9qQnFhWHNBVjQzSElvMFZfX3N0QXdzQ3FIaURhT2hLRm1uaTZIVVpJb3kxOXBfdVc3Wm4wb3RZdVJQUlI5cER2RjlmbFo4YXh3?oc=5",
+      "primary": false
+    },
     {
       "id": "ab2229aaba8ef32b859c",
       "leader": "bernard",
@@ -7485,21 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbzZ6SnJ3c3dTZGpVR0dhM3JEdWdDLThiaFpsTktwYVV4Q3VaZ0JzMFRoc1F1VDR3RGlHd0tMcDRWQlpqTzd3X1JmYWc0NjluRjNyUWI3YkttVmtaZFRXSUJ3MzlzRndRNm9PZ3lYd1MzdGFndU5RS3ZhQ1RYSVF0a0tWMHN4QWxWU2VycHZMT0lCdU9SRHpjT0drZjJxdkI0ZUFCcA?oc=5",
-      "primary": false
-    },
-    {
-      "id": "83faba1bb67651822ff7",
-      "leader": "saleng",
-      "date": "2026-10-06T01:25:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "‘Amit Shah – why are you and your police afraid of women’ - The Shillong Times",
-      "summary": "‘Amit Shah – why are you and your police afraid of women’ The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVkZGUjVPM2xJVWU4b2N2ai0yY25WWjZDZVp6cGhkdjQwUVpXRkRSWl8zUXpZTWN5MGxSa0R6eWFuVzNqak9qa2lyMG5Ba05mNmdQNEJpaS1aRElTc05UYzRjNVp5NFRYYjRPZUszVURpbGNkQm04RUVWVkNDMl9SNXU5Qm1KTjRhR1o1R1JGUU9qWHRsOVpYV0JR?oc=5",
       "primary": false
     }
   ]
