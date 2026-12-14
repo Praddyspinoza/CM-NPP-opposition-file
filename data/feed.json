@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:42:17.336021+00:00",
+  "generated_at": "2026-12-14T14:22:17.555192+00:00",
   "status": "updated",
   "items": [
     {
@@ -183,21 +183,6 @@
       "primary": true
     },
     {
-      "id": "7632ad4775481e48f4ee",
-      "leader": "mukul",
-      "date": "2026-12-11T13:15:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Members of Meghalaya Legislative Assembly - Meghalaya Government Portal",
-      "summary": "Members of Meghalaya Legislative Assembly Meghalaya Government Portal",
-      "source": "Government of Meghalaya",
-      "reported_source": "Meghalaya Government Portal",
-      "source_domain": "meghalaya.gov.in",
-      "source_tier": "Official / institutional",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Wc1hJMVI0blQ2WEhMaHIxUjIxeUlxOHd3azRfWW9hX1JNN0hpb1BhLTdWMEFGVS1IbmJkaDJrMDZQVlNzUkpuQnh5RTFRSVhBRGk3ZWJreU9BWHB5T2djWVhn?oc=5",
-      "primary": true
-    },
-    {
       "id": "b92a3e78f6901e924a22",
       "leader": "mukul",
       "date": "2026-12-11T13:15:00+00:00",
@@ -225,6 +210,36 @@
       "source_domain": "meghalaya.gov.in",
       "source_tier": "Official / institutional",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LWmJqdWtEamdYY3p3dXJ6Nk50NVFPVlNMbUlBZGFjUFRnb0dsSVZCM0ZHX2lVS2JFN0hMM3NxNEFmY0hSM2h1dldENVBzbHcyVFFDQ2dtbjM?oc=5",
+      "primary": true
+    },
+    {
+      "id": "64a4f6fcba1b71158f5c",
+      "leader": "saleng",
+      "date": "2026-12-11T13:15:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Shri. Saleng A. Sangma - Meghalaya Government Portal",
+      "summary": "Shri. Saleng A. Sangma Meghalaya Government Portal",
+      "source": "Government of Meghalaya",
+      "reported_source": "Meghalaya Government Portal",
+      "source_domain": "meghalaya.gov.in",
+      "source_tier": "Official / institutional",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QaEJFOUxqUUY2S3JYYUlMLWZ5Umt6ZFdhYUR4SUZQWVl3RFg5cml4NWl1SHdSaDVNQlZfWTE5TWh3aWsxTGFOTGw4VQ?oc=5",
+      "primary": true
+    },
+    {
+      "id": "8b96015cb69eef5d6dd9",
+      "leader": "saleng",
+      "date": "2026-12-11T13:15:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Members of Parliament - Meghalaya Government Portal",
+      "summary": "Members of Parliament Meghalaya Government Portal",
+      "source": "Government of Meghalaya",
+      "reported_source": "Meghalaya Government Portal",
+      "source_domain": "meghalaya.gov.in",
+      "source_tier": "Official / institutional",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96MUExTFJCY2JscjcwVWNGUlMtNTk5cGVsVHF3b0p2RVpyUWdwZTJPTzBsZVp6RjNtNlBjMWo1ZThEVmlPXzQ2cHdCOWpKV3psd3c?oc=5",
       "primary": true
     },
     {
@@ -1068,21 +1083,6 @@
       "primary": false
     },
     {
-      "id": "64a4f6fcba1b71158f5c",
-      "leader": "saleng",
-      "date": "2026-12-04T11:38:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Shri. Saleng A. Sangma - Meghalaya Government Portal",
-      "summary": "Shri. Saleng A. Sangma Meghalaya Government Portal",
-      "source": "Government of Meghalaya",
-      "reported_source": "Meghalaya Government Portal",
-      "source_domain": "meghalaya.gov.in",
-      "source_tier": "Official / institutional",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QaEJFOUxqUUY2S3JYYUlMLWZ5Umt6ZFdhYUR4SUZQWVl3RFg5cml4NWl1SHdSaDVNQlZfWTE5TWh3aWsxTGFOTGw4VQ?oc=5",
-      "primary": true
-    },
-    {
       "id": "86458d6eaeafbc16e6de",
       "leader": "mukul",
       "date": "2026-12-04T03:59:13+00:00",
@@ -1473,6 +1473,21 @@
       "primary": false
     },
     {
+      "id": "2a7822a2960fe3d3427d",
+      "leader": "bernard",
+      "date": "2026-11-29T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Bernard accuses GHADC EC of misleading Guv on SER Bill - The Shillong Times",
+      "summary": "Bernard accuses GHADC EC of misleading Guv on SER Bill The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTNkbkE1MmlaYl9SbGlIYmI2aUM0b2xORWpYNkFhMXAzOFpmR3E5alE1V0ktUFp6Z0FmRVREbGM4cWFJc2NZcG43UHRuSWY2c3RRSklaeHRiNGtxeG8wRGl2eWlRR2p6blZkUF9FbE9WeXZqV2ZWcXlXWHUzX2V4WkVGV2Y0TXQxQkZUb2d3cFNjTFdQaGpIWHE2VQ?oc=5",
+      "primary": false
+    },
+    {
       "id": "ef1f7bc6590bdf4e5e6b",
       "leader": "bernard",
       "date": "2026-11-29T01:29:04+00:00",
@@ -1530,21 +1545,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Zby1KQmFSLTVfcllNaVloazBELWF2VDBEUjNHb2tfNk95bU9CcFNrSWk0NFFHZlE1WXk2QlltY3hyUW1hLUJQWVFlWFhpN0xkU1ZlUGN0aEpiMDZ0WWtvSVdhaEZCeEE0QTA1NFh3bXU?oc=5",
-      "primary": false
-    },
-    {
-      "id": "2a7822a2960fe3d3427d",
-      "leader": "bernard",
-      "date": "2026-11-29T01:24:10+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Bernard accuses GHADC EC of misleading Guv on SER Bill - The Shillong Times",
-      "summary": "Bernard accuses GHADC EC of misleading Guv on SER Bill The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTNkbkE1MmlaYl9SbGlIYmI2aUM0b2xORWpYNkFhMXAzOFpmR3E5alE1V0ktUFp6Z0FmRVREbGM4cWFJc2NZcG43UHRuSWY2c3RRSklaeHRiNGtxeG8wRGl2eWlRR2p6blZkUF9FbE9WeXZqV2ZWcXlXWHUzX2V4WkVGV2Y0TXQxQkZUb2d3cFNjTFdQaGpIWHE2VQ?oc=5",
       "primary": false
     },
     {
@@ -2535,6 +2535,21 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOW9aWG9ELWtNWm9FZWdGOGFydjNKWWxZcURFem95cUJjRmN0NjBfeUJBY1lWSUIydkdvcWYwNEtqai1VUkROUlA0SVZfel9xOXFCUVRBS29zRmRSQkZTZ2MyOHVxMk5faDc1elVYWGhQbjJub3hEUXIybVlMamV0Y0lxRlVpOFhPdDJaNDJ1OE9talF4YklFOUt6UTJoRWMzOTFDRGFwcEJXNUFTVndhTEFKUFF0N2RPU1E?oc=5",
+      "primary": false
+    },
+    {
+      "id": "0da9b9139bc71b680881",
+      "leader": "bernard",
+      "date": "2026-11-19T02:22:40+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Meghalaya govt will clear DA arrears, CPF matter is before court: Prestone tells deficit teachers - Hub News",
+      "summary": "Meghalaya govt will clear DA arrears, CPF matter is before court: Prestone tells deficit teachers Hub News",
+      "source": "Hub Network",
+      "reported_source": "Hub News",
+      "source_domain": "hubnetwork.in",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVTBQME9jZ3JUUkNVVTB2d2VlcnJKTzZvV0VVTkVWRkRxVVA1ZzJtVGJqanN1bUg3V20wNndzVl9GX0JXZFNFdGlkY0REbldLbFZPNW9RWlpja0ZQaTBkdTkwVVY5c1lkSDktbFMtcEo0TDc0QTNSMXo0eXVlWnIyYnNpc1lMamlHcXdzVzNXakFxdnlIYkMyRVVhWmZ2TDJBMWxNNW1rZHc1dW5hTW55SDFGWlRnQ0QxTUE?oc=5",
       "primary": false
     },
     {
@@ -7485,21 +7500,6 @@
       "source_domain": "highlandpost.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00T3lqYzlmeE1zcDFpRGhrYjQxd3AyRGNHUy1RVGZVYlRQa2YzU21hbWZ3XzNvTDlhdWNweFU1SXlSUGtYejZISVNiQ01reGxLRXhrVVVSUXVfLXMtd2wwT3hRVTlNY1daRnBMSzFaZnd1czlXWkM0S3V3?oc=5",
-      "primary": false
-    },
-    {
-      "id": "c89f556318e3f1b0cb2c",
-      "leader": "ardent",
-      "date": "2026-10-08T00:58:50+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Firm on AG’s removal, lawyers hold protest march - The Shillong Times",
-      "summary": "Firm on AG’s removal, lawyers hold protest march The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUk5VVUyVEliVmdWYk5xMnpxR0xKdk52M0dfSVlKZGNzYWdFcnNXMlZjZ0hCVU12OWFtSW1ZbzFpckVsUEpqRkUzNm1DYzQ5RU55Q0tyc2Z2d3FLNkNoUmU3VDlIbHZsRTJPQTB6X2RaWXJkRzFyQ0FLN3NwUFY2d1VGVkZUcnFxQTFldWJmSy0?oc=5",
       "primary": false
     }
   ]
