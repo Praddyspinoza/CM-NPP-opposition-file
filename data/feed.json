@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:45:01.763002+00:00",
+  "generated_at": "2026-12-15T19:37:16.786875+00:00",
   "status": "updated",
   "items": [
     {
@@ -45,6 +45,36 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQVBzQkxsM002aEZCeS1lRmNkQkkzTEc0akw0US1GeG1odURUeUNJdDFuNElPNHF2cTNyZS1GMTZLTWJ0VjdKLTdYUlN2MnRzdlJGcHNNODdjNTdMSGhuUDZvNUp1TWpheld2RUFXSzZCZHVUd3VyQ1J0YldTamNEUU5sSmducmcxREx2dEJqOEVQWGI2VzRpc0RaSlRDUWlYZ00wLTVMR1VWR2lIeHIw?oc=5",
+      "primary": false
+    },
+    {
+      "id": "dbcedbc97449cb5be69f",
+      "leader": "ardent",
+      "date": "2026-12-14T21:51:26+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Established 1945 | Page 36284 - The Shillong Times",
+      "summary": "Established 1945 | Page 36284 The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TanVKQndydGpubEhmQ3d6dk5hd2otR3ZXenYwUWhjc2NVWTYzR3Y3d3Q4SzRPSVNDb2dvRjdWdE8zSjh6M2VwSTQ1aUF1TFRiX3V1N0IwYy1MRE5xeDRNZXBldXIyX1BydFQyVlhlY2g?oc=5",
+      "primary": false
+    },
+    {
+      "id": "b4ea844f6e0636e483c8",
+      "leader": "saleng",
+      "date": "2026-12-14T21:51:26+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Established 1945 | Page 36284 - The Shillong Times",
+      "summary": "Established 1945 | Page 36284 The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TanVKQndydGpubEhmQ3d6dk5hd2otR3ZXenYwUWhjc2NVWTYzR3Y3d3Q4SzRPSVNDb2dvRjdWdE8zSjh6M2VwSTQ1aUF1TFRiX3V1N0IwYy1MRE5xeDRNZXBldXIyX1BydFQyVlhlY2g?oc=5",
       "primary": false
     },
     {
@@ -4503,6 +4533,21 @@
       "primary": false
     },
     {
+      "id": "c5dea1576a62191d2d95",
+      "leader": "bernard",
+      "date": "2026-11-05T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Assam Career 2026 : Madhabdev University Recruitment - nenow.in",
+      "summary": "Assam Career 2026 : Madhabdev University Recruitment nenow.in",
+      "source": "Northeast Now",
+      "reported_source": "nenow.in",
+      "source_domain": "nenow.in",
+      "source_tier": "Regional / national media",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1E5MnRLcmdyeTVLcHJ3WG1JTWh3YV84OHN1anFsN3hobWRLSHV3TWtJZl9WTG52aTlDTzNpM2xfTDFvbUZIaGh6VGhkbENRdm5JUy1neWFnWGwyU1o2c1pQTHYxVXhpVURYV2tXTGVuMzlzN2I0OER5RWNUcDhBTW13R0RsSUJ1RGhOczFn?oc=5",
+      "primary": false
+    },
+    {
       "id": "bc199478ef80a5b50389",
       "leader": "mukul",
       "date": "2026-11-04T19:26:20+00:00",
@@ -7455,51 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0d3Ymtyc1FNcXBpY2hRc05SNWxzSVZMRnNUa1ZHVWJueWozYVVZZ3ozNkJxLW9ZTzNzN09kdFpOb2hTenFUZWdGVmg4b3lJSEhUVy1fMktaWThMYWxxZUJSVWhDQVpDdE9wMmMwZDFsXzM3VEd0bFdtQXNlb0t6QnBVSnViYkJ2ZTRBZHdIam1rNVpfZWtR?oc=5",
-      "primary": false
-    },
-    {
-      "id": "d76e1020ddf76811eb59",
-      "leader": "mukul",
-      "date": "2026-10-08T23:48:39+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Cong bike rally in Shillong seeks CEC’s resignation - The Shillong Times",
-      "summary": "Cong bike rally in Shillong seeks CEC’s resignation The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2t3U2x2d244d01YWUhLWUtpSE84OFVadGctcHJSOURqZUZ3Q2lJRjhpOXo0RUluWnBRMWF4bFY4R28tM01ZLXVFNG14NUY3dktSS1QyOU5mX1ZJVVZndjFQREl3M3NrQlZNeXl1R2VqNnRKZDIwVHhhUk9rY1hDMXNHaExLdE51bTV1Z0Y2YTVrVmtINVE?oc=5",
-      "primary": false
-    },
-    {
-      "id": "7745333242adfe701338",
-      "leader": "mukul",
-      "date": "2026-10-08T23:48:21+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Govt finalises bidder for Polo Complex; ops likely soon - The Shillong Times",
-      "summary": "Govt finalises bidder for Polo Complex; ops likely soon The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM0R5UGlBWFpLa0ptXzEtMW9rZ1hpc2NTc0dTbUczZ2MxenVsTXZMQ09OaGFVUkE5VEcxUjhldnA0YUNSQlZ0ZzNsX3Nyb0prM19jb0xQTUU3NGRaU1FJZGZWZTR0ekNtOEswclg3OThDS2xQT3dET1FlWE8xWl9uSGk0N2dxejY3cGxpSlk0V2tGUUs5RU1ueENqTQ?oc=5",
-      "primary": false
-    },
-    {
-      "id": "a7bb962bfbdf127c81b9",
-      "leader": "mukul",
-      "date": "2026-10-08T23:44:44+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "News Capsule - The Shillong Times",
-      "summary": "News Capsule The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIY3FiZTBHekZSWkJUV2F0MENrYmFLZmpLYVl0WXBFVHZuWkpGRnh4cl9XaGRRT3loVFE2TnZlNXQ5REU4bDdNLTRRR1lwVG1jWlhBZ3JXTHhfOVl6UUVKZ2k3WndnVjlqbWc?oc=5",
       "primary": false
     }
   ]
