@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:11:28.997671+00:00",
+  "generated_at": "2026-12-16T11:47:27.534293+00:00",
   "status": "updated",
   "items": [
     {
@@ -48,6 +48,21 @@
       "primary": false
     },
     {
+      "id": "75c95b09009129010378",
+      "leader": "saleng",
+      "date": "2026-12-16T05:23:12+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Complaint for defaming woman JAC activists - Meghalaya Monitor",
+      "summary": "Complaint for defaming woman JAC activists Meghalaya Monitor",
+      "source": "Meghalaya Monitor",
+      "reported_source": "Meghalaya Monitor",
+      "source_domain": "meghalayamonitor.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6ZG12MFVMX0I2ZWZwVHl3NWtYT1dvREI4a09zdlR1dTZUMWlfd25MR3dLM0NTRzRiUzJkRU1qNGRicUZxVG9zOFNldTFJRmI1UnIwUDZ0WUlxNXVLNmNoSzA5dF81bkZnSEFlNWp2dC1aZUZreFZUSlpKa3E?oc=5",
+      "primary": false
+    },
+    {
       "id": "7b9db57469a46ba42c31",
       "leader": "saleng",
       "date": "2026-12-16T02:36:35+00:00",
@@ -60,6 +75,21 @@
       "source_domain": "highlandpost.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN29GSFJRa0R5UFdUcjdRdHNVbGUxNHhVTTVaaEc3RU5oaThybU9YQ3ctWTlueDljOXRtN2V1aVdhaUp0ZHp2Si1ISVBVMnFlX1QtRDFBUm53eEIyZU95SFgzVjdFS3YyZEh6LUJVdHdJVHhLXzFDeG9ObVpid1lfM0FYR0NvS18tOGpQYXFCZkR1WXVBa09N?oc=5",
+      "primary": false
+    },
+    {
+      "id": "48d600d02136d6d7f601",
+      "leader": "mukul",
+      "date": "2026-12-16T01:51:53+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "By Our Reporter - The Shillong Times",
+      "summary": "By Our Reporter The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFZ0c1dHVUhXalFGcXZaQlk1R0hxSlJOOHgtN1RIQ2JsWm1CSXZvbXR6a2FRejhiNjVlWjdpMEdLMFdxYkpnbUZzNk96UlBZTmNaSjdiWFp4ZkpFUkJhVldxcE1KLUFPUFRKYm5SSkIwaUZNUG1FLWZhTFBnRmRpX3lxcXZmcmlKNkF2Zw?oc=5",
       "primary": false
     },
     {
@@ -7470,36 +7500,6 @@
       "source_domain": "hubnetwork.in",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUxZd3VNT25teEZPdmpjWWxsZ3FfcndkRzVmOUt0Y19HOS1WN28xVWtSUGxrVFJnaTItbUpaSk0yQjY1eGNSbUVRZmNZV05TN1ZEOXJFblBfbkp0cmRwaWJnOE9fRE8yLTc1TDJyQm45WFRCRWNrc29sQjJod1BMT2NtNUxaMXRNR2FkOTRZdEdlUTZ3OXpxcl9BNEE2VGMt?oc=5",
-      "primary": false
-    },
-    {
-      "id": "9fdc2830742a752ed5f0",
-      "leader": "mukul",
-      "date": "2026-10-09T20:05:44+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Gipin party-rango napna miksongani dongja: Mukul - The Shillong Times",
-      "summary": "Gipin party-rango napna miksongani dongja: Mukul The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSFQzU3U2NDlwbWVzTXZhZG1mSU9PWm10RUZtYXBqdXNoelI2U2pKdmlQZkEzZ2QySDRvWXZLbU1SQnpUc3Mzd05lS3UtZ3lCNnJ1U01VTUV4QUxnWko0MU1FZTZKUXRCamY0ek0xdm9JLV80UmlUTW8wQk1GWnM2eXl3bWJJQ3ptMWYwdV9hd1FPUQ?oc=5",
-      "primary": false
-    },
-    {
-      "id": "246a8263124c64f17cd8",
-      "leader": "ardent",
-      "date": "2026-10-09T19:54:37+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "VPP, CoMSO fault govt for inaction against AG - The Shillong Times",
-      "summary": "VPP, CoMSO fault govt for inaction against AG The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ2JiU2F2YUpNV05rVzNyY0ZKQV9peG5qbHdrY0Qta2FjT1MwS2xFOTRTX2lhbXoyMVhwRUxzUm95Q1dxeGlQeElOLVpUOTFHaDctTGJHNHZDTmRVWkp2YkV6MXFBMV8wZG85MTAyZFJPeVRoS1VwWDdfcExqTGZqYjl0NTItLVQyU1BMczJB?oc=5",
       "primary": false
     }
   ]
