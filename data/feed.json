@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:13:42.341122+00:00",
+  "generated_at": "2026-12-17T06:00:20.889487+00:00",
   "status": "updated",
   "items": [
     {
@@ -108,6 +108,21 @@
       "primary": false
     },
     {
+      "id": "8d19b7a98df9302db3da",
+      "leader": "saleng",
+      "date": "2026-12-17T01:10:26+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "News Capsule - The Shillong Times",
+      "summary": "News Capsule The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01c0pIMUxTc0EwTDRnQndaeXVQVW1jQ1lUN0ptMUtKVWZ2RGtLWjJFZlFxRHdBa3JKUlR4OVhsSE4yYWZCN0xjOUpLblhjcXJpQnZiYkp1UHlXcnlUU3JZNF9NZ18zZWVfSnc?oc=5",
+      "primary": false
+    },
+    {
       "id": "e95b170dd49486e73475",
       "leader": "saleng",
       "date": "2026-12-17T01:07:31+00:00",
@@ -138,8 +153,53 @@
       "primary": false
     },
     {
+      "id": "9c9bbe385047b8c21dca",
+      "leader": "saleng",
+      "date": "2026-12-16T16:14:40+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Wat sngewthuh bakla BJP ba nang kiew na ka jingdon 10 MLA, ong u Saleng | Ka rai u paidbah kan dei ha u 2028 - Hub News",
+      "summary": "Wat sngewthuh bakla BJP ba nang kiew na ka jingdon 10 MLA, ong u Saleng | Ka rai u paidbah kan dei ha u 2028 Hub News",
+      "source": "Hub Network",
+      "reported_source": "Hub News",
+      "source_domain": "hubnetwork.in",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaVI4Z29rQW1mbXRSVVgwbVpObUUtT0x0dnozUlNlY01yOVBUMkh0NmJLMmxmTi0zbmlSX1lVS1NZM0dOcjR3RlRjdjQ2dGd6bW1RYkcxby1VUmVWWDQ0cWk4YUFZNWFTbHhWTzF6aDR2Um1WZlhoOXgtRzRmOG83ejkwQjR1YjN6TmJBWGVSemhUSTV2TFpVeWJyV2xqVk12Y2Itb2FvczlhemRoZ3lvU0l6S2pwYzBrVHNYY1d3N0pia0s0RVVz?oc=5",
+      "primary": false
+    },
+    {
+      "id": "2ac565202e7e393cd6ba",
+      "leader": "mukul",
+      "date": "2026-12-16T15:20:11+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Established 1945 | Page 35568 - The Shillong Times",
+      "summary": "Established 1945 | Page 35568 The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoUXdhcllYTExIZTRvenZkV0JxMV9MLTZqZFF5dEEwSFdCVlJ4ZUNrN0pnRXBjY2ZSVm9SeHlVdTJlYXFqb2RRRnNvOFl3ZVJEekdzcU9YYTVtcnNpSi13ZURoSQ?oc=5",
+      "primary": false
+    },
+    {
       "id": "09af772411ce3817485c",
       "leader": "mukul",
+      "date": "2026-12-16T11:17:34+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Established 1945 | Page 36328 - The Shillong Times",
+      "summary": "Established 1945 | Page 36328 The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6VTU4VXBIbXpJTmtnME1xWWFOUEszdm55TnM3djBJUlJSQ1BRaElSaWp2Ymh3Nm1IRHZBdmYyLVFMMXEtUlBGaWwzVjZoZW1yemZmUFB6dzNGc3IxU1lwMjg2WU11bHV3cVpCaExNc3JoUQ?oc=5",
+      "primary": false
+    },
+    {
+      "id": "afb458228cc2455cfce6",
+      "leader": "ardent",
       "date": "2026-12-16T11:17:34+00:00",
       "type": "news",
       "category": "News",
@@ -7440,66 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVlaOXI2OTM1ZWNJNmM5Y29VRzFNOXFrQWplLV9OcWRfLUVLaWRhX283Y21mNWJJVmM5NHZwRjJLVDZPdml3WWFUR0Jtcnd1V0ZVOGdZUFBBbGZRREdkNzRtYlcwRDVVMm9LaWpTbF9NMjVHTmstUnoweUllR2FQYlBSWDVNcTdyODBsTndnQi1lTWRIb09DV3lqdWM1dw?oc=5",
-      "primary": false
-    },
-    {
-      "id": "01212c9f34950109ba10",
-      "leader": "ardent",
-      "date": "2026-10-12T00:41:41+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Give BJP five years in power, let Meghalaya benefit: Shullai - The Shillong Times",
-      "summary": "Give BJP five years in power, let Meghalaya benefit: Shullai The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlJ0QmtES3ZDRExtQ2dmYXRiZ0dzYXVfMGxZLTdhZkJxbi1pYjhEMTlCaEpZOUpxNlhuZ0FicnpoaWJVSmw4WTQtZlFibnJDXzByYWY1MHFpbm9zU0RyQ0xzWHhZX0pJNEFhM3ZmZmlQNVMtMUtvQWcxeUhjSHhPem9mTzJ6RmE0WXRMcDhINGtlTlVvMWJtU0xQR3V0N2R4?oc=5",
-      "primary": false
-    },
-    {
-      "id": "b8f2533ea0ba2b329879",
-      "leader": "ardent",
-      "date": "2026-10-12T00:40:41+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "VPP eyes 32 seats in 2028, warns of zero tolerance on corruption - The Shillong Times",
-      "summary": "VPP eyes 32 seats in 2028, warns of zero tolerance on corruption The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUjI0VDdFbTNKSElwYkN6X0kyUFRHRC02SXZfdk1tWFJWbDFVeXQtQncxNS1vcTVfQ2did2xpR2JLTTJ4X0lfZENuNWJQUkVHT3E2S2xySWhSYldoOWZvSmxoenR1cVhXX2ZBdHpZbTFmVEdpSTk5Y1hiRW9nUFU2QWhjQzk4NWhQM0dhQ2hhVUxBM2E4SExmZHgwWUxmc2ZFNTAyQUMyQQ?oc=5",
-      "primary": false
-    },
-    {
-      "id": "f20a0e14c7bd6eae0459",
-      "leader": "bernard",
-      "date": "2026-10-12T00:36:15+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "From Our Correspondent - The Shillong Times",
-      "summary": "From Our Correspondent The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fOC1rSDBhMEk1aDR3bUEzMDhTSF9YbTNScjhEVDBzckRpcUdKV1huRVk3YWlOX3J1bEE4RlhBUkNuc2d2Qld6NUtkVE13WXpQYm4xeTNvODJVTTBvQzR5RHJDc2tmbEZLTlZVQnNZcDNtNlhxdEdkWg?oc=5",
-      "primary": false
-    },
-    {
-      "id": "f2e0d4f35140587ed97f",
-      "leader": "ardent",
-      "date": "2026-10-12T00:35:54+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Centre explores revival of small-scale mining in state - The Shillong Times",
-      "summary": "Centre explores revival of small-scale mining in state The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenJHbDB4V2IwTXpOQ2R5V1I5LVphaFYtRV9MU0ZWclM4cmdwN19aSEZJNmMtZEZxVElNbkgtZF8tVVN5cDAzejBBcTRZRXFVQm9uWEYtaGlBZDVpNUhxcVJkSElNYW0yMlBaanBobklUR2k4UGRTS0hzZE5uODZhYlBqWEd3ek1uQzF3QjNHTFJ4d1VIUnpHUjVoMA?oc=5",
       "primary": false
     }
   ]
