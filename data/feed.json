@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:15:34.948346+00:00",
+  "generated_at": "2026-12-18T05:31:34.652015+00:00",
   "status": "updated",
   "items": [
     {
@@ -75,6 +75,21 @@
       "source_domain": "eastmojo.com",
       "source_tier": "Regional / national media",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbWdSUDFtS2tSM19pM0ZuWUZvQ2hJR3hPZnBTWmxjODg5cVVtZGJhdENtWTlVTlRQQ3cxUDZweG5ubGQzaVpNMVFyUXAyZHZMY1g0N19heWJsTWFGRHdWczFWWlNwVmJobFBmNUluZlJWTUtMektkQW84aExGV0VTUTl3UmhuY0I5a2QyTjdiVDQ3eXh4UE5pRWJEWWVTMWlOWHkySG1CS2hrN05SN0tScGxB?oc=5",
+      "primary": false
+    },
+    {
+      "id": "3a6389e171692ef8ce57",
+      "leader": "mukul",
+      "date": "2026-12-17T06:16:58+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Established 1945 | Page 23646 - The Shillong Times",
+      "summary": "Established 1945 | Page 23646 The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WNFo5N1hPa0VwM2lhUTFiME9qTEx6QmxaTEZkZmgzYklPdnFaYmtHNmt6SXNpNEVFUHBTdTAza3BLeVhsREsySjJWUkNaLVdQbkdPZGUwaVlrM1k?oc=5",
       "primary": false
     },
     {
@@ -7485,21 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM0hkTUNXS2lkMDlSOUtqaUl3SVlTNGFmZlotaXc1UGZKb0ZjbDhRRmlDWFlEQVV0T044NUZqOGZHYUZ1OXpCNHRwVHRJaU1laTJBakFLZ0hkdUcwTTl1RWlHWDduR1FrSUtzS1VVUVppTHR2QkEzNGRFanNGdmRCUllMU3NIWHpFY2xXZndpbVVqUzR4c1RuNWJBdEZkRWJicUhIOGt2dVJ4TTRtalRoNUV0YnhaaVpZbTFuNmlzdEpULVVHTEgycDNrWnZXMnc?oc=5",
-      "primary": false
-    },
-    {
-      "id": "1671d6ad04479c1aed9b",
-      "leader": "mukul",
-      "date": "2026-10-12T23:33:39+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Established 1945 | Page 36334 - The Shillong Times",
-      "summary": "Established 1945 | Page 36334 The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14d2lPSlJ0S2Uta0dKUWVYY2JRRzUxekc3ZVpzQm0wM2x6SUhBTy1UNzk4VElsMldwbGFrWUp6T1h0YW1sd3BMSWo1VXZwLU96QllDOEI0UkZkaTRNRmNhdlZFQQ?oc=5",
       "primary": false
     }
   ]
