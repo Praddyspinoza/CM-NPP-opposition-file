@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:04:57.091235+00:00",
+  "generated_at": "2026-12-19T05:22:54.689566+00:00",
   "status": "updated",
   "items": [
     {
@@ -15,6 +15,21 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObE9tZ1BvckZidGxpQVNCVEhPMDViVEp0M3ZSVFhUcDVjM3VULUwwWGwtTDhEWW4xLWhob0lBdzlwN2I3Sm5EbWUyNVdOWi16UmxINDFWeHVvNEtWd1NsQlNSZEFzQ0wyT3dtNHpCWk9WTUtsZ3p2R08xWUstLTJrbEJISXpoZUJCa19CSFZTT003UzJ2UVFDT2M3ZDFyeXpHV09KbjRzRjNCQy03bmVNSTVPbHU0c1JS?oc=5",
+      "primary": false
+    },
+    {
+      "id": "8a8a8a0e30c06653ed4a",
+      "leader": "ardent",
+      "date": "2026-12-18T07:57:38+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Ardent Miller Basiawmoit Archives - Hub News",
+      "summary": "Ardent Miller Basiawmoit Archives Hub News",
+      "source": "Hub Network",
+      "reported_source": "Hub News",
+      "source_domain": "hubnetwork.in",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94dmNBVk41WDRWaHF1QUxpRS1wcVZucEZhSE1PUDA1elFfV0NoUFBvYy1lM3JfRWVITl9ZZlNzanV5NGpqWVhXc1N3aHZxa2NLWDNlYVFGd19HWnZmUk1veA?oc=5",
       "primary": false
     },
     {
@@ -7485,21 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1gycXZjSHdWX05iYV9ZZURXdXFFNE9wU1M4OTVENUtQMEZJdnRQMTVXdEJJaFY4bXphRzB2a0puSWJGdjBuMUtub3pxY0FhaE5KdElTTXBhU25WaGxuVVlHUXNoaEVJWE0zN3poRGdkaTBuZVluUm1ObHdNZUNMamhIbzZ5RmUtOWV5QWFtc0ZMdWI4NkJ5Z3l3?oc=5",
-      "primary": false
-    },
-    {
-      "id": "0d043c910e0d25b86d1a",
-      "leader": "saleng",
-      "date": "2026-10-13T00:01:06+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Dy CM downplays CJP challenge, says Meghalaya youths are ‘intelligent’ - The Shillong Times",
-      "summary": "Dy CM downplays CJP challenge, says Meghalaya youths are ‘intelligent’ The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWpzMWkwOHVuM1VsaFJmeF9uVnFEOVprTWRNemgxeXRGU19jaU9XMVYxU1pLbW4tZWh3cnphWlJxZmJXSGppa20yZlY0S085aVlpOFNJVDJpdVpsVl9rR0pDTFdVWENQZjlIY2JiVEJ6REQ4Vl9WRVlXQjJrWGR0b2dhVWVEcG9TTjEyN19oVWRmTXg3OTdHQWlMWjhMTEY5emRSMXNVUVJnbTIz?oc=5",
       "primary": false
     }
   ]
