@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:52:50.302944+00:00",
+  "generated_at": "2026-12-20T05:12:39.347204+00:00",
   "status": "updated",
   "items": [
     {
@@ -15,6 +15,21 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KYWVzeS15SFQ0bi16VkJ0dVFScE02OXZQNnBxd1RUSGFnQ19rdnBlblhqTjZoVklpUVVLVWZZbXVGX1lUdEhldk1JbWFfNzRyMUJBNXI3aW9VdWRmZDBpSkxUYjZCaVRRSFE?oc=5",
+      "primary": false
+    },
+    {
+      "id": "8d83f53aa4dc04d0aa6d",
+      "leader": "mukul",
+      "date": "2026-12-19T06:20:09+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Established 1945 | Page 36214 - The Shillong Times",
+      "summary": "Established 1945 | Page 36214 The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lQ2thMFUyQmxwWVczb1lNQVhSYUZKUGgyeFZFSVFjMmtiY2laeVd2T09JT1ZlOW8yanlfaVo3SWxwS191T25VbERxcWtiVVJZRkN0UGdkdEF0WEY2VDNyaFA3cDdRVE1EamF1bDFvb1A?oc=5",
       "primary": false
     },
     {
@@ -4608,6 +4623,21 @@
       "primary": false
     },
     {
+      "id": "a11e1ebf7c9c1eae3b06",
+      "leader": "bernard",
+      "date": "2026-11-11T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Teachers of Kasturba Gandhi Balika Vidyalayas without salary for 3 months - Meghalaya Monitor",
+      "summary": "Teachers of Kasturba Gandhi Balika Vidyalayas without salary for 3 months Meghalaya Monitor",
+      "source": "Meghalaya Monitor",
+      "reported_source": "Meghalaya Monitor",
+      "source_domain": "meghalayamonitor.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc1BVeHg4MVB2b3hZZ2wwY3daaV9VeTdJQWRPbmRaTDJlSkVSbVk0TzlrZy15Sm5yZ3JMdWQxeU9BNVlKMmhSMjBOMkxaXzFXbXhtZnlNZm5kWXZtRzVRQmJONC1OMFl1WnBCRDVvblIzZnNvZDhTczcwNE5QczhIb0JNRkhyX0xSVEtRQW5GYWc4Mlh1aVJ3VkNxS0xDemMxSDZvbzRB?oc=5",
+      "primary": false
+    },
+    {
       "id": "cfa97f5c7dac41420720",
       "leader": "mukul",
       "date": "2026-11-11T03:18:33+00:00",
@@ -4620,21 +4650,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNS0tMnJLVnNMa1R6T1dGMnd4VUQ3U3I3cnhCaWNoTHlKOWk4NFpDSTdwZ1c3S3JXUG5yempqZFVSN2NFSF9JSGoydjRad1VtbUJMZGFOdlZGemd2V2t6aEVUeW00SmpfdkVtOWhWbDA4RUViVXBSY2IwMVEtYnJZaHI5bm55RmpGc3FRUThoU1NlTi1Xc2I2aHpxUkxFVUVlRDlkcGxLbFdtRVZncmhHOXpzN3E?oc=5",
-      "primary": false
-    },
-    {
-      "id": "a11e1ebf7c9c1eae3b06",
-      "leader": "bernard",
-      "date": "2026-11-11T03:13:59+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Teachers of Kasturba Gandhi Balika Vidyalayas without salary for 3 months - Meghalaya Monitor",
-      "summary": "Teachers of Kasturba Gandhi Balika Vidyalayas without salary for 3 months Meghalaya Monitor",
-      "source": "Meghalaya Monitor",
-      "reported_source": "Meghalaya Monitor",
-      "source_domain": "meghalayamonitor.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc1BVeHg4MVB2b3hZZ2wwY3daaV9VeTdJQWRPbmRaTDJlSkVSbVk0TzlrZy15Sm5yZ3JMdWQxeU9BNVlKMmhSMjBOMkxaXzFXbXhtZnlNZm5kWXZtRzVRQmJONC1OMFl1WnBCRDVvblIzZnNvZDhTczcwNE5QczhIb0JNRkhyX0xSVEtRQW5GYWc4Mlh1aVJ3VkNxS0xDemMxSDZvbzRB?oc=5",
       "primary": false
     },
     {
@@ -7485,21 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuNjhEQVk3eXdVZjRTbFVyR3ROZUhTQXRJLXdCd2VGcmc1R3U1S1BkemQ0Um8ySC1KWG9rQ1ExVFlnOFFoMFdpUVBfdG9vU25DT1BkT0I1bTRWam8?oc=5",
-      "primary": false
-    },
-    {
-      "id": "ccbda3506d26e834e72a",
-      "leader": "saleng",
-      "date": "2026-10-13T05:09:20+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "By Our Reporter - The Shillong Times",
-      "summary": "By Our Reporter The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdjFKRGp1OWxudzlQVEd5OTF2RTNsNVdTNFBnTzlNMjFQeEhZdGRwdjRwdGlpaE1rVmpuZUNiS1d4ekg3RzdVMkxtLV9zWFhQZGwtVU01MHJ4N1ktazl0WHFwV0p6cnVxdkp6YlhhTzFoSy02d3FNcHhtRHEzdjFjelV6b1k4NUlpSHlpb3JrTmw?oc=5",
       "primary": false
     }
   ]
