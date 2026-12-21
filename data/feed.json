@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-21T02:00:35.484089+00:00",
+  "generated_at": "2026-12-21T05:49:49.203217+00:00",
   "status": "updated",
   "items": [
+    {
+      "id": "34ee80f1fea9161e1749",
+      "leader": "saleng",
+      "date": "2026-12-21T02:36:01+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Meghalaya Archives - Page 352 of 363 - Hub News",
+      "summary": "Meghalaya Archives - Page 352 of 363 Hub News",
+      "source": "Hub Network",
+      "reported_source": "Hub News",
+      "source_domain": "hubnetwork.in",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hd1gtVklJMWVsMHB4b3hNOXAxdXpUS3lqU0FJWW5hSFpTMm9KSFJnU0xMZm9PUVE2OVJiUUthMzlPMnd3aVJSMkpXRmVUQ1VPY1lRVXRIaWs?oc=5",
+      "primary": false
+    },
     {
       "id": "6917d124dd27eafd9a2e",
       "leader": "saleng",
@@ -7486,21 +7501,6 @@
       "source_tier": "Official / institutional",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmVHpLSGZIZmlGRlBiQy14WWNQdlFBS1E0Q2puLWlVM3ZuLXV5czBQd1J6Z1VtM01mVGJlVFUtUTMxVmZZYzBlMFBJUHVDMXNVa0hRTmRVcw?oc=5",
       "primary": true
-    },
-    {
-      "id": "4a1cd328b34901de80ac",
-      "leader": "bernard",
-      "date": "2026-10-16T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Bernard alleges scholarship payment anomalies - The Shillong Times",
-      "summary": "Bernard alleges scholarship payment anomalies The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVmNndkZyR2Z2LTF5dzdfT1dDTXJKQ2pma3F2ZFVsOGswdlZLUG04TWNZbXdaLUl5ZVQzWG5UYmtUOWRySFhJM1JpQlNpZmNlWkk3RHdURzlvazk5QU5qTl9nTEtPODJyQkR4UjFNMmxmelNCbVRHTW5ES3BVVDZOQ1RwMWh6VlUwdWdYVk4wTQ?oc=5",
-      "primary": false
     }
   ]
 }
