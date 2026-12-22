@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-22T03:53:12.298993+00:00",
+  "generated_at": "2026-12-22T06:48:43.824590+00:00",
   "status": "updated",
   "items": [
+    {
+      "id": "7135bdcad89dbf9f5744",
+      "leader": "saleng",
+      "date": "2026-12-22T04:04:26+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Krismasni somoio Parliament Session-ko ong·atanina Tura MP sing·doa - The Shillong Times",
+      "summary": "Krismasni somoio Parliament Session-ko ong·atanina Tura MP sing·doa The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZXp6OTBDMGxEMlY2TFN0VkYtWjJVTEFxekIzZnF1ejBqZy1wdGNRLWQzQzdtZGhnRk0wX0E2VElRVTlEczltXzJDTmtzVjhJNnhsQkdFWjgzdFpLeU5fc3hVZDBuYmtYbG9yc285Rld4WVZsWVdBQU1QbHRaOGZWbndISG9oX25INEZCZzFBU19CYXdWZG1POFQ1RmlNbnhVZlNDOHFSSXJVUm9sbDVtS3hMQ0ZyTmdCbXc?oc=5",
+      "primary": false
+    },
+    {
+      "id": "f0d882667391355c18f2",
+      "leader": "bernard",
+      "date": "2026-12-22T03:52:55+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "GHADC-o kam ka·giparangni bangki dormahako election-na skang matchote on·china Tura MDC dabia - The Shillong Times",
+      "summary": "GHADC-o kam ka·giparangni bangki dormahako election-na skang matchote on·china Tura MDC dabia The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSWFLUlh2dXRmQ29JQjU3WW53eDY5SDZZZmpOek9EcHZuWExVbjlWYVkxUHJodmhjeDd4MXY2dG5wZ19xRzQ2by1yb3NiWlBSb3FEbUlEQU1HenhJSjEzNEZXbGFkTGFNZDdpQlZQMHk0QlhMWEFRTjdoYWxjem5BNU9yd0pGUWU3Ul9FN0I2SjBiWm5KV3pOZXUtVy01d3paUVVHVUliSGdERUxnTDludElkWjVndnFSS1N6cWN0WVdmYUdhVEMwRTVKeEFuOE8wTjFDUWhucWZlNWls?oc=5",
+      "primary": false
+    },
     {
       "id": "4d1a7a6c4e452fc37280",
       "leader": "saleng",
@@ -525,6 +555,21 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSV9lbjhEVE1kLWptYmRZLXJvd0x1WHE5UmIxd3Y5ZjR0cUhaMGk1bzdzUU1LdlBTZkE5UXdxSFZteWRTWmhGZndpLWdEXzhBWlY4UzhkMGl6TmwzcEwzVkpEenNOaEVVRXNuVzlGVzE0Sk1yNmZqbnRGMUlPQzFfTFpLb3hUbFQ5RnQwVkM2LUc3YmZmMUJ6QTZoeU5tdy0xdF9GeVVibmF0bHVyWTVOUi1oQlVSenBOQThkOTdoN1Ywb1ROMUZUR29iYUhpbk1PRDg1ZUIySWVlQQ?oc=5",
+      "primary": false
+    },
+    {
+      "id": "b94e91b44454adc047a5",
+      "leader": "mukul",
+      "date": "2026-12-17T23:18:58+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Established 1945 | Page 35584 - The Shillong Times",
+      "summary": "Established 1945 | Page 35584 The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mekVQY2JnV0xweG9nNUM1VDMtWjd1Tjc0WDNlbV9jRkZnNDlacDdZQk56MFFaRXR4cXJOT3dLSGc5SDI1eFVwR0J5Mmhma3I1VEJlbGwwcm4zTGpPTEZ6LTkyRGhzM2NGbmg4?oc=5",
       "primary": false
     },
     {
@@ -2115,6 +2160,21 @@
       "source_domain": "indiatodayne.in",
       "source_tier": "Regional / national media",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVUZERVJ6SS1fVUNrcDdQckU4cDJDRmtjT1RtRkYtX3VZdEhYUEprRkRmSGQyRGEwYl9fc1NWUlAtUDFOV1pxOVJYMDFwRHpxaVMwUWVVOFNlbkU0eWo3RWV0cG1ZRDRaQlZUSlNCdzM3am9KS3YzX2pMYXZoTGRON1NqMUxvd3lCS0RFV2FXLXo4WmZHUjFOU19hOG5YR3gtVTJiRlBTVkk2bU41UnhCdnpEV3pFWnV1eGN5YVRHd1c5Uzd4WXBuMDRnd2kzRGpEc21WNzlaOWNGbjhHem9vTlpyTl9Fakc0bjFueUF0UTBOQzZQWXA1aEZFMko4UU4xTzVzTzNNRGJlYzRKcE9xbUFuN3hOeklUQ1FBM3ZSR1VSR0HSAagCQVVfeXFMTWYzenlvODJPcW01a3pfQWhGcG01Tk9OZV9JWTd4dWJveU43aHlLVW9YdGNld0xRdWRwVkZyQUlGNUpCUm5IWFN4UzlTUjJ1clFlWlZJdWVqc0UzLWNyX2dRRmxhcGViVzlxTWlxdkQxdzJDRTF1VGJ1ZVFpWXVmay0wVjRXd0Q3ZjRjWUNJMS10ejR4aUZybUM1M0YwLWdMSDk3azkySzB1WHg5ZS15RFg1X0d6Z2gtUEE3cG02cy1QT2ZZZGpnT2JlNHNaOXdjbzh0cmVVUEd4YXEyS2RRM0dhRnlJd3JTUjZ4My02LWV1QXVKZExkUTZma0hrc2ZSLTdNenFNVTVOOGxjcDJSdkFrVzd5Mi1YVVd3WXhCdEFESU5rU2tvcFk?oc=5",
+      "primary": false
+    },
+    {
+      "id": "a954c17c713b40556114",
+      "leader": "mukul",
+      "date": "2026-12-08T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Meghalaya Assembly to hold special session on December 9 over 132nd Amendment Bill - nenow.in",
+      "summary": "Meghalaya Assembly to hold special session on December 9 over 132nd Amendment Bill nenow.in",
+      "source": "Northeast Now",
+      "reported_source": "nenow.in",
+      "source_domain": "nenow.in",
+      "source_tier": "Regional / national media",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUtJWjNKSDlHZVUzNlYyV2YtNm1RY1ZvNktyREpvQXJta19iNkwtNEF3U3hhaG1vdFZYNnloX0tIN3B4OGtfMnF0ZHNKN1JpS2pCVHI3cjl0aXpnRlBpczJIazRiUGFIU1JsYnFmVnR1bXktVURzdkRRWndKSURNVThaZ1JlU1dfWjJiWFNBbzRrTEExeU1sUWhDblM1V1J3dWRRSDFvVHU5V2RxVGxHWmJSVEhzVjBtckRaWm5TdGc3dVFj0gHKAUFVX3lxTE80blJLMHljUEo5RFJVaWgycTd1YkdRdWZDa3ZBck9pMURQZjlkV0lILXJZU3BKZ0ZoUzhMb3NyR0VnU29WUE9zajh4eE1QTHdQNWlEX0NPR19JNGJMcDFycU5UeFBHM1pXVkVObmFkd2U5UlJLR281T3BLd3owSlN1NjdWcFNoNXlCQXRmWHkwSWEwTzNxVi1RWXZQanItcGdZemFYdUFlOXN2ckYxYTFneUpFSUxaeTVjdUV1dEdwcnpmTkR5YTFiSnc?oc=5",
       "primary": false
     },
     {
@@ -7440,66 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTTA2UGgzSFVPUGV4QmFGaHdyb2QyeWVhdTJ2VmgwZXRSQ2Y0OFh5dTd3aGpTbGRhUUdTUXVZOUUxQnlDY3l5VTMxdW1TVlFVcU9MSEFrQ05iUGVUNlFILVQ2cHJGa1hpMHBCVGhQTG4wem5ObW5VYmpqU2pnVzV2ZHJlRzh0NUFfdzNlNlFnYXVCNVRxa0o2VGU4Ul8?oc=5",
-      "primary": false
-    },
-    {
-      "id": "d5903b0c49193797ee48",
-      "leader": "bernard",
-      "date": "2026-10-19T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Bernard demands audit of smart meters amid soaring power bills - The Shillong Times",
-      "summary": "Bernard demands audit of smart meters amid soaring power bills The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUVlM09IaW5PUGlGUGkwSjRoWW5Nb0hVMEY5b09aVndpLWdSeUUtajhNSEc0TDJ5cnN0XzZNQnNSTTNORE9aYW0tcUNoMWwtbmtBd0hwdWdvOENsTlFCT2ozdUFneVdVN2M1VTh1U0lpYnVYbFJuMzlZUE9IaDM2TS1GYkZ0RWVmUlZaTmF3M21HUlYydTZrMkdQTDczTG5tX1QxTkpn?oc=5",
-      "primary": false
-    },
-    {
-      "id": "0ffc1b619cf68add14b8",
-      "leader": "ardent",
-      "date": "2026-10-19T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Basaiawmoit defends Adelbert’s suspension, stresses on discipline - The Shillong Times",
-      "summary": "Basaiawmoit defends Adelbert’s suspension, stresses on discipline The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb1NtdWlxSXFpTndNYXZ3T0x0dXhVbDZCZ2s3bkVhSEpuUHFweGE1bzJCVHhXSV9MYzN3MkZuUzdyT2hyVlkyY211M2pCekxVVngwNG1WVFNaRTVydUJUSnIzYzhxUWxwX29ndWhzdy1RWTA0SG02a0pKTV9PcndIWEFCenlQRGFCa3JHZnQ4eGxTd2o3dmpRcGc2a1VFTWVhblBLUTRGZw?oc=5",
-      "primary": false
-    },
-    {
-      "id": "214f59e31d6af80aa80a",
-      "leader": "ardent",
-      "date": "2026-10-19T02:10:20+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Established 1945 | Page 35836 - The Shillong Times",
-      "summary": "Established 1945 | Page 35836 The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZaS1Qa2UyS3Q0RnFTOExoQVlJSWZMZnZ2eVgzZWtyMFNZM3RmaUU4MksxMDhEMktIMzVsUDVDVlBFQ3FNbWowck8yZVU5RjQ1WHc?oc=5",
-      "primary": false
-    },
-    {
-      "id": "9205a00eb191cc45b535",
-      "leader": "ardent",
-      "date": "2026-10-19T00:22:08+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Devotees are seen outside the Jail Road Puja Mandap on the occasion of Maha Saptami on Sunday. (ST) - The Shillong Times",
-      "summary": "Devotees are seen outside the Jail Road Puja Mandap on the occasion of Maha Saptami on Sunday. (ST) The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdFJ4X04xanlBS2phVEVrRkRWQlFITjVtTWlWcFBlRFktd1dlZUl5RU8xRy1ZSW1hWDJyVnlCUFEyR1R6bzBIZ0tZblpaM1hYblF4TXRiSTdJQjkxNUQ1YlpRNHdwVjhwRGx5NXU5MVdYRTlpdzVHLU4wTnd4RVZTN2RYeDhoMGEwZW1fZ2ZKb3JSV0R4Umswdmt5aXlfLUhwNUI0OWxxMUNpNThIdGFRTVM3UjZnVFlyNTljRS1HcVpRZk5NTkxNZUpqU092WnZlZjBR?oc=5",
       "primary": false
     }
   ]
