@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-23T03:18:03.173667+00:00",
+  "generated_at": "2026-12-23T06:10:06.347365+00:00",
   "status": "updated",
   "items": [
+    {
+      "id": "db8d04e9765778e76f7d",
+      "leader": "mukul",
+      "date": "2026-12-23T04:17:16+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "A·dokni gital Assembly nokko bilsi 25-ni ja·man nokdonggaa - The Shillong Times",
+      "summary": "A·dokni gital Assembly nokko bilsi 25-ni ja·man nokdonggaa The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNF9yOVlHTktaY0ZmRW1ub2ZTbW5CcHRUTS1ncU8tSEx3M3FscjU1UG1oZURKM1dwc2RJR0NDbnVWbVRyMEhQbC1SdGRCSnpyNkUydXNuNmhHZWJqekt2MldMWGtFUWJjckFMY0VGb1Fua1NzQlFsamV0RUNxRkNIQ3RGdUxRVEVKRUZEUTZJQ213RVo1RVhXUFFSNFFGMG8tckVCSE55QThYektsSlE?oc=5",
+      "primary": false
+    },
     {
       "id": "030048e9368402cf3089",
       "leader": "ardent",
@@ -7485,21 +7500,6 @@
       "source_domain": "highlandpost.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanZLZGJ1aTFYZWhvUkR4Z1ItSzh6alhJNlBfRzNKalp5M256aEE0Y0hZbFVZdEFtTnMyWVl5clE4VXNCcmVlLVBEVWdRWXdEcVZ5SDB6UmFSNEg3anliVDdubkZXbWR0LXdOVHBhR0RPM2FxRDlRNDBaNW1nb2pSdlRfeVo3UFNJN0hv?oc=5",
-      "primary": false
-    },
-    {
-      "id": "fa85191673d87d6bd8b6",
-      "leader": "mukul",
-      "date": "2026-10-23T01:52:59+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "On Being Conrad Sangma: A Critique - The Shillong Times",
-      "summary": "On Being Conrad Sangma: A Critique The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwUmxEejdlSURxdVEzZlZ3SThwQUU0UDJjMjVOX0Nwa0h0OFRCd1AxV2lUeGJLSThRNC1laDlSWlBsd2xmc0hQNF9TZFFQVm5JMVRjMHhRbUxGRmszZE9yTlItc1VIZHBaYmlHTGk0U2hYZGpNMWVnMDI4UU1kNDA?oc=5",
       "primary": false
     }
   ]
