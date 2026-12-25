@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:02:57.602138+00:00",
+  "generated_at": "2026-12-25T06:17:22.668897+00:00",
   "status": "updated",
   "items": [
     {
@@ -15,6 +15,21 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV09SbGlYZDNkNDRoOHNhUUhnYk1VUm1YSDJEWWc2Ri10azJyZ3k0RUVnMS1oR29NTldnaGpLTXdYU3dFQWp0WWxWa2loQjRoN3A4b2lDdUVtMWNuUmZTeW5pRjNTN3dxcUVEZUhtRDZ1RXlOYTEtZXUwX3pDek9hb3hWbXdENV9jS2hIWE9WZ0pyUU9aZkE?oc=5",
+      "primary": false
+    },
+    {
+      "id": "3ea1920e6ed754be4ef5",
+      "leader": "mukul",
+      "date": "2026-12-24T08:00:44+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Established 1945 | Page 35816 - The Shillong Times",
+      "summary": "Established 1945 | Page 35816 The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KYWVzeS15SFQ0bi16VkJ0dVFScE02OXZQNnBxd1RUSGFnQ19rdnBlblhqTjZoVklpUVVLVWZZbXVGX1lUdEhldk1JbWFfNzRyMUJBNXI3aW9VdWRmZDBpSkxUYjZCaVRRSFE?oc=5",
       "primary": false
     },
     {
@@ -230,6 +245,21 @@
     {
       "id": "d5de8301f862c88cd55b",
       "leader": "saleng",
+      "date": "2026-12-24T01:41:42+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Meghalaya Police inducts 404 constables; Conrad stresses integrity, anti-drug drive - The Shillong Times",
+      "summary": "Meghalaya Police inducts 404 constables; Conrad stresses integrity, anti-drug drive The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUw3VkduWjZuRllXNkV0NmExLWZ1U0FZMnFNdjdvZ256aDhjTWU1ckdzS1pJSHZtRTNEbXlBS2l5RWF5Y2RxTTh4M255WEJOakNuME96S0FhREpIYUxUa3l3OHZKRTVObW9JMldQcEVqV2tFREw0REdQTDFKdmVNbF90U1hmRkVwMmROVVdmWURsT05WZDJ1TW9BemdkN25pX3pxVFpjSWVGbmR3azctMzdaZTFUR3lCNmlERUpfYw?oc=5",
+      "primary": false
+    },
+    {
+      "id": "09459a7a0fd371b51814",
+      "leader": "mukul",
       "date": "2026-12-24T01:41:42+00:00",
       "type": "news",
       "category": "News",
@@ -1050,21 +1080,6 @@
       "source_domain": "indiatodayne.in",
       "source_tier": "Regional / national media",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kYUc0SktjRmNVakhqOTkzQ1VHSFRuZHF2MGNrS21kZjJJTV9uQTMtMWVxX091QWFCX0JRUEtTZV9XR3h1Y2ZCNXlfTDliS0xidjd3TlJObTN4OWNLeUNtWg?oc=5",
-      "primary": false
-    },
-    {
-      "id": "3ea1920e6ed754be4ef5",
-      "leader": "mukul",
-      "date": "2026-12-19T17:51:14+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Established 1945 | Page 35816 - The Shillong Times",
-      "summary": "Established 1945 | Page 35816 The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KYWVzeS15SFQ0bi16VkJ0dVFScE02OXZQNnBxd1RUSGFnQ19rdnBlblhqTjZoVklpUVVLVWZZbXVGX1lUdEhldk1JbWFfNzRyMUJBNXI3aW9VdWRmZDBpSkxUYjZCaVRRSFE?oc=5",
       "primary": false
     },
     {
@@ -2988,21 +3003,6 @@
       "primary": false
     },
     {
-      "id": "3bfc14d9fa23e905113c",
-      "leader": "ardent",
-      "date": "2026-12-07T15:18:28+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Entire Shillong ropeway plateau non-negotiable: Ardent - Meghalaya Monitor",
-      "summary": "Entire Shillong ropeway plateau non-negotiable: Ardent Meghalaya Monitor",
-      "source": "Meghalaya Monitor",
-      "reported_source": "Meghalaya Monitor",
-      "source_domain": "meghalayamonitor.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHBZbG9oU3B4TGY5LXVGemZPdksyZnVhb3NXd09nLWNNWFYyTzJYdUJjdDJJNWhPQXZ0Y1ljRjFDUDhmQzRoRlA1R2xkcEFvNk4tZU0tXzhEVnM5Wk1zcmwxNGV3MHFRU3YxQWRpLXkzV1hsY1hkQU81ZWIzbFFseUNySC1OcHkyQ1ZZ?oc=5",
-      "primary": false
-    },
-    {
       "id": "3524a9d3daf6fde46c8d",
       "leader": "ardent",
       "date": "2026-12-07T14:54:57+00:00",
@@ -3090,6 +3090,21 @@
       "source_domain": "indiatodayne.in",
       "source_tier": "Regional / national media",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUTZfX2lCQzlFSWUyenpEUmtGbGtCdGVkaDRodkJmWWV3WjhXQm5JaHNCSldxTXoxNDY1UlJDRGlOLW5HZ0QtMmVlcUg5OGFtZUQtRm54OWFuUDNaMU1Zc1FBVjBCUW1PUUU3UGlaM2VJZW90R1RFT1hnYmNIN2haQjRWUDBoTU5kT3JBanNTejM0OGdQMWwzRkFrZUY1X3gwaVVxNWhmckxKNXVxTTYyUWJmYlkyRkF3UHRLakxhSWRBREtDSElwTWtRakFtSW9mLW1lLTBDM2tzamfSAeABQVVfeXFMTzdDN0o5MEtLdmo2dmE2aXJkS1BaUDNZbkxqSmV6NGlONjNrV0g0VUV0RHlFMzJCOHFBZ1ZGUHpDSXQ2bVB4b2NYWmFQWnh2ZUhMZlV0MWU2aDhJVzQwWWFHMTlDaHNPZUFiVFdZYW1wX1VfdldaQXJVYV94TEVsZXB4dnVCQkpubGdPbkFfdDVZYml3S0ZpenpzUnc1SE44SmtaYU42c0Vna3lTTWU5YUNuNGNkV3AtRGw5d2xuMl9YcjVfNURrUUY1QVpXZFFsc25QbnU1M0QwYkNOOTl0RTI?oc=5",
+      "primary": false
+    },
+    {
+      "id": "3bfc14d9fa23e905113c",
+      "leader": "ardent",
+      "date": "2026-12-07T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Entire Shillong ropeway plateau non-negotiable: Ardent - Meghalaya Monitor",
+      "summary": "Entire Shillong ropeway plateau non-negotiable: Ardent Meghalaya Monitor",
+      "source": "Meghalaya Monitor",
+      "reported_source": "Meghalaya Monitor",
+      "source_domain": "meghalayamonitor.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHBZbG9oU3B4TGY5LXVGemZPdksyZnVhb3NXd09nLWNNWFYyTzJYdUJjdDJJNWhPQXZ0Y1ljRjFDUDhmQzRoRlA1R2xkcEFvNk4tZU0tXzhEVnM5Wk1zcmwxNGV3MHFRU3YxQWRpLXkzV1hsY1hkQU81ZWIzbFFseUNySC1OcHkyQ1ZZ?oc=5",
       "primary": false
     },
     {
@@ -7485,21 +7500,6 @@
       "source_domain": "hubnetwork.in",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZnNPVVhzbjJNSV8xMk1PazJyUzVZbzc0UHN6bmFSQk5aT0VqMDZxUWNSUUtWSWtQQWYwZnpjUkU1QW42QTFBY2g0S21pY0EzdEU3M0I5VHAwWGZzMmlTbnRYQjNRMXZORUlMaVBwV3NPRWRDUEN1N0xMNE00ZkpING1ub2NpQzF2ajBBU1JUNVRmdU4zMVpWZFVZSWtjUHpOUF9nbktUaVRodUEyX3lsX2tHby11UnRSY3o2UzhRVXZvX29wUUxiSlY2cGZoN0Rod3JSMWlOZFZVV1Jo?oc=5",
-      "primary": false
-    },
-    {
-      "id": "5f62c520ab4a4e95dbd3",
-      "leader": "mukul",
-      "date": "2026-10-28T07:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Mukul Sangma flags militant groups’ possible revival, seeks police overhaul in Meghalaya - India Today NE",
-      "summary": "Mukul Sangma flags militant groups’ possible revival, seeks police overhaul in Meghalaya India Today NE",
-      "source": "India Today NE",
-      "reported_source": "India Today NE",
-      "source_domain": "indiatodayne.in",
-      "source_tier": "Regional / national media",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNem42YzUza015NXdLbEVlaV8yLTJhQVRYR21FM1c2ZkJhWGJhd01nWUtaRTdwRGIzRGNiRW5zRi15bTVQQVRHMUQzOW9ZOFpNUzEyLWx2N3huWjluWGxRUVRFV3VldzgwS25UdTlRSjFqWEFrUHRvQ0hfQmNoWnFUTGxfRE5iaHZKMERyc3pfTVBWQTM3Q0ZJNEthRjQ0ZG1hWnNNekhCZHVnUGRNZkIyUk5fOTlSUHNDMkxLd1JOcnpkZjItaE9Tb0pjakRoUUNCWHRmRThjakdZazFjSFJPbTZaUdIB6AFBVV95cUxOMVF3N2ZGWDItRGVQckwxWFZUbWV5RnlKMFFRYnM2MzJEczVQRzZXbEJGWTgtTzhLcXI4ZUVtdkNmTWFaQ2Y5ODVBam03dmxhLV8teEgxQ3NZaU55ZWxhN1gwWWljYkY3M0pNM0pDdmJia3Y5VmRpbUp6TG11Yi1uak81NlE1b184aWdNb0luTmNldzBVOFRSaW02Z2NFTVJNcmRfall2SlVmV0JzQV9yRVREeGRBd0l6UnY5ckZJeXdCNkU5SkJ5eEN6MFNGeVhlUVhNNkJOejRQUHIyaDItVzVGd1NVakpW?oc=5",
       "primary": false
     }
   ]
