@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:57:02.247221+00:00",
+  "generated_at": "2026-12-26T06:05:09.023783+00:00",
   "status": "updated",
   "items": [
     {
@@ -510,6 +510,21 @@
       "source_domain": "eastmojo.com",
       "source_tier": "Regional / national media",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQmFqcVNhcHBZVU85dVFqTHJQLThDdXV3UVYyeFR4M1pweDh3MTN3b1BKQmx5X2tHWjFrVDVpTHRZT3U1SkxjcXZBYXI2OHFqZE96UzkxOWtLeWlIUWpPR1hwTzY4cTlDQUdxMDJNRmFSVHRNdElxcjhObnBwTnAtcjNnR2EtQQ?oc=5",
+      "primary": false
+    },
+    {
+      "id": "a18e3ce845ce4a056883",
+      "leader": "mukul",
+      "date": "2026-12-23T09:45:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Nagaland’s final electoral roll has 12.23 lakh voters - EastMojo",
+      "summary": "Nagaland’s final electoral roll has 12.23 lakh voters EastMojo",
+      "source": "EastMojo",
+      "reported_source": "EastMojo",
+      "source_domain": "eastmojo.com",
+      "source_tier": "Regional / national media",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KQS1BZHZINnFCWF8xWUt0TWhmblQtYzlVR2VkaE5PNFNOSE4tWXNNU3dTTWc0T0w0UWYtUUFVNFhxaTV3S2VTQjVDU2VSWGd2Z0ZKenpLZlFNcE1lUk01Vm5oVGl5aWMyTXJEQ05FRVVwQW9kaFg1TkIweF8?oc=5",
       "primary": false
     },
     {
@@ -7475,21 +7490,6 @@
     {
       "id": "a32c12ee9dedccb8109b",
       "leader": "mukul",
-      "date": "2026-10-29T00:13:27+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Mukul for urgent filling of vacancies in police - The Shillong Times",
-      "summary": "Mukul for urgent filling of vacancies in police The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnpua0dJbl9hR1kyWFNhUXRCd25UcHlBOEVBTkhkTVdzOGU1TVlYYnRHUXV3aUhDUWxFVG82SkF6UjcyZTZ2X3VSWGY3cWVXX2g3ay1qcGgxa2UtZERHU0N6aVVYM0RXX3gtQWxucFRMcDR3V1Y0RXJfRXN2aDkxOEZPbmtJa2N1eXI4VDZHSGd0UQ?oc=5",
-      "primary": false
-    },
-    {
-      "id": "e0d59b774f06e59ebd5a",
-      "leader": "saleng",
       "date": "2026-10-29T00:13:27+00:00",
       "type": "news",
       "category": "News",
