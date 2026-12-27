@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-27T02:32:30.886473+00:00",
+  "generated_at": "2026-12-27T05:54:52.653292+00:00",
   "status": "updated",
   "items": [
-    {
-      "id": "0c4d628ab80f81131e5c",
-      "leader": "ardent",
-      "date": "2026-12-26T17:55:11+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "VPP-led inspection team finds 9 water sources - Meghalaya Monitor",
-      "summary": "VPP-led inspection team finds 9 water sources Meghalaya Monitor",
-      "source": "Meghalaya Monitor",
-      "reported_source": "Meghalaya Monitor",
-      "source_domain": "meghalayamonitor.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFY2M2ppV3ZkZnMzdzRvQ1RUU0x2cXV3Sm8ydmVFTnZncjBSbUhMVV9qMnd2T20yb2ZQRlpOWUZwT2Z2clYtVHpudVNCa095R3BOckt1Mzh1N29wbnp6S3lLODBfTFFPbnNkUTE0cmJTYU9FUGJEOTA3N0h5MjdPXw?oc=5",
-      "primary": false
-    },
     {
       "id": "a5475d986e83d02caaba",
       "leader": "mukul",
@@ -3648,6 +3633,21 @@
       "primary": false
     },
     {
+      "id": "0c4d628ab80f81131e5c",
+      "leader": "ardent",
+      "date": "2026-12-04T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "VPP-led inspection team finds 9 water sources - Meghalaya Monitor",
+      "summary": "VPP-led inspection team finds 9 water sources Meghalaya Monitor",
+      "source": "Meghalaya Monitor",
+      "reported_source": "Meghalaya Monitor",
+      "source_domain": "meghalayamonitor.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFY2M2ppV3ZkZnMzdzRvQ1RUU0x2cXV3Sm8ydmVFTnZncjBSbUhMVV9qMnd2T20yb2ZQRlpOWUZwT2Z2clYtVHpudVNCa095R3BOckt1Mzh1N29wbnp6S3lLODBfTFFPbnNkUTE0cmJTYU9FUGJEOTA3N0h5MjdPXw?oc=5",
+      "primary": false
+    },
+    {
       "id": "86458d6eaeafbc16e6de",
       "leader": "mukul",
       "date": "2026-12-04T03:59:13+00:00",
@@ -4921,6 +4921,21 @@
       "source_tier": "Official / institutional",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Fa3kyQ1NBSWUzNjhCRjBtUjkwbXJfVU9mS1VQeHoxNUhBOUczTFVYM2FmbXVKdlZpZmdGMC0zU21sU21HVThsSFFYQ1dFMXl2SldLSTJOUQ?oc=5",
       "primary": true
+    },
+    {
+      "id": "b5d61b2fdb7c3375e807",
+      "leader": "bernard",
+      "date": "2026-11-20T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Atleast 18 deficit college associate professors get over Rs 3.4 lakh salary - Meghalaya Monitor",
+      "summary": "Atleast 18 deficit college associate professors get over Rs 3.4 lakh salary Meghalaya Monitor",
+      "source": "Meghalaya Monitor",
+      "reported_source": "Meghalaya Monitor",
+      "source_domain": "meghalayamonitor.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbE4xamo4S0wtQTljeV9sWEtxbkp6MWQyRDhrZjJNZUFIdHdyRTN5RUlid1phMFdzeHVUWXVpMG5Xa080S2V0UllvaFNCZnFfN3lTRXA2eWhGRVJNWmlGWnJ3ZTg4S1NJSkRiQ3VKbHNfdGtfaVdaRmdjTEVDRFZoZndoYUFGdHFQMGVzdW1IbzMxLVdVNUxsMldQQTBSSGhiQ1hMenp2RQ?oc=5",
+      "primary": false
     },
     {
       "id": "de39d9d7d89dc5310cfc",
@@ -7485,21 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbE5UZ3kxR2FzVVphbnZ1NFhrUmNGUEwwV3YwNWxfNURjWjFkdGFQNGxaQldMQVJIekRWenV3Sms0UEZ1VEJGU19hS0Zpc2N6aHAtNnpSUE1tWDNUUDQ2emhIVjZ0ZTkza3o0Wkx0ME03dG5UWlVRRjktVXE1aHp3MG8xT1NINktsQTdYZDFjSTRERko1ZVlQUzVDa00yQQ?oc=5",
-      "primary": false
-    },
-    {
-      "id": "ebb9d91fa4e03d779fa7",
-      "leader": "mukul",
-      "date": "2026-10-29T03:22:53+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Tura-ko Winter Capital-na dabiako chu·sokatchina AHAM sorkariko didia - The Shillong Times",
-      "summary": "Tura-ko Winter Capital-na dabiako chu·sokatchina AHAM sorkariko didia The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVTEyN1J3N3doS05QZENIcmc3aXFrVllhbVZFb2o3alZFUzVBcUVVSWZOZjJ5MGRYRVJrRmx5cWJlWEVJS28wUEMxcG16OW9VM1RXSVR2bGhlTVRZUXNoSk5EN2RaSTVKdXptZTYzNm1RQXYtYmYwcko1aFFCWjJKX2ctLUh4OWRRV29LZl93anlIbkU4bHRuSzNfbGZidWxTdVN0clYyNDZTVFhWMHVvU251cXBudw?oc=5",
       "primary": false
     }
   ]
