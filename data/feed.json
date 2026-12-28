@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:50:23.875919+00:00",
+  "generated_at": "2026-12-28T06:50:19.064230+00:00",
   "status": "updated",
   "items": [
     {
@@ -305,6 +305,21 @@
     {
       "id": "6feb0d13e654bc2f8bc4",
       "leader": "saleng",
+      "date": "2026-12-24T03:03:28+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Russian missiles kill 2 Ukrainians on the eve of Christmas ceasefire - The Shillong Times",
+      "summary": "Russian missiles kill 2 Ukrainians on the eve of Christmas ceasefire The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeDhhTnJ2MktrclZmUGx0T1B0Qk9nLUttMDZKZ0UtLTA0aVRvNnJ4bFVxTExhSmtXVG9HcDBUU2w2RXhzVVIzNV9yRzMzVWdmWkdLMF9KLTNJd1AzZjBjUURyZVFsT3ZaZllRcnhQWmhvb3hjZWZwQUVGWXpndUJDVU5KeU4ydHBwV0F3a1hFcnVHcUdJVE5xZTNoWnlKUThvdFhaVUFRc2VEX2NLTUE?oc=5",
+      "primary": false
+    },
+    {
+      "id": "9cb1710ad2fc53d3567c",
+      "leader": "mukul",
       "date": "2026-12-24T03:03:28+00:00",
       "type": "news",
       "category": "News",
@@ -7485,21 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMXpsY3pBTU9rUzhvbndUY0pMN2dsazRCMll2bTJ5aFpfWjJRTWxLQV9rMnRJbkVINW5GcFNyMy1NYnJHcUkxeWlFbXJhVU5GX2lJcjRlb2ZSYkNBY1NmeWNVb3RiaW9hUndzZVBpZnNqdjNSbEhWOE82ckQzaW5TdTVZd3NNS01zdEpiQ2hIeW5vSDR6bUo5U0RZclAwbjNkVWcyWWlpZlBlTFUwMnZ3UGM4dGw1WmZId2ZfeEYxc2doSElWbVIxczV3?oc=5",
-      "primary": false
-    },
-    {
-      "id": "aa222b8fde465c3d914a",
-      "leader": "mukul",
-      "date": "2026-10-30T03:15:18+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Niam gri koela bikotaniko sandiroka ‘dakmikako’ dontongchina Mukul agana - The Shillong Times",
-      "summary": "Niam gri koela bikotaniko sandiroka ‘dakmikako’ dontongchina Mukul agana The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMnR4NWdCM0VUSmxRaHM5aHh6SjZzQVdOMllDdGZoY0dhUkhSd21WOHVBaVg3YzROVlJTU2EtQ2ZnTzg3RkFXYmh3RHF0djlIVGNWOG45N2tZTUpwYkRBMUw4eWhPMTliQTdCcHFuMnVDeDRDSUs5Y1BDcUJUTS1wUmE4NTJuT2V5WkstdWhlZ0VZRDloakw2M08xeW1zaUo4ZGZRcFVLRVBzSk92a3RjSw?oc=5",
       "primary": false
     }
   ]
