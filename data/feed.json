@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-30T03:29:43.009799+00:00",
+  "generated_at": "2026-12-30T06:42:04.536217+00:00",
   "status": "updated",
   "items": [
+    {
+      "id": "3bfc14d9fa23e905113c",
+      "leader": "ardent",
+      "date": "2026-12-30T03:17:20+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Entire Shillong ropeway plateau non-negotiable: Ardent - Meghalaya Monitor",
+      "summary": "Entire Shillong ropeway plateau non-negotiable: Ardent Meghalaya Monitor",
+      "source": "Meghalaya Monitor",
+      "reported_source": "Meghalaya Monitor",
+      "source_domain": "meghalayamonitor.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHBZbG9oU3B4TGY5LXVGemZPdksyZnVhb3NXd09nLWNNWFYyTzJYdUJjdDJJNWhPQXZ0Y1ljRjFDUDhmQzRoRlA1R2xkcEFvNk4tZU0tXzhEVnM5Wk1zcmwxNGV3MHFRU3YxQWRpLXkzV1hsY1hkQU81ZWIzbFFseUNySC1OcHkyQ1ZZ?oc=5",
+      "primary": false
+    },
     {
       "id": "1725245027e144f51600",
       "leader": "saleng",
@@ -135,6 +150,36 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Va0FEOUJWZ094TTFNSlhnVE83NkJENU10NW1lM041Z0NESnN2QTlDOS1PeGkxT3hUZUpLWDBpelZBUm54T2dQNzdvOGl4ZmFLeVpKZno5ZzBJRGZ3LUpvZFFxTnJyNW5XVHFXMmdoTDY?oc=5",
+      "primary": false
+    },
+    {
+      "id": "9951dca6dffd71a9fc7e",
+      "leader": "saleng",
+      "date": "2026-12-30T01:21:11+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "U Rupang initiative extends festive aid to 13 needy families - The Shillong Times",
+      "summary": "U Rupang initiative extends festive aid to 13 needy families The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25JLW1seXQyVm03YUJPaTV1bWFqVFJUVVJJU2RRSXBwWE1FNzJGbEYzcWl5eXFZR1lEbDlzZUJQUktiU0NuckQzam1zVU83N2tvVEg2Z0dKV1luMHRqdFYzbHY0bUpoLVktU0doXzVhbHZRZ3FWbHd3RWZWX3BVT1ZyQXEtY0JOa2ZKbk1NUnZYWWhlcEpDTzctanpjLTlzeWRR?oc=5",
+      "primary": false
+    },
+    {
+      "id": "3249ef5d7cf640284965",
+      "leader": "mukul",
+      "date": "2026-12-29T17:59:11+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Region - The Indian Express",
+      "summary": "Region The Indian Express",
+      "source": "Indian Express",
+      "reported_source": "The Indian Express",
+      "source_domain": "indianexpress.com",
+      "source_tier": "Regional / national media",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWdmOHdBdERDQ3RPY0djS1JOZzBmOWNFQWNDRF80aklBYmxTbXdBUW5rSkthU3M4aUZnSWxBanpjUkQzLWhkNm5iVzR2QS14UGh4by1fTTdESEJBd2VEMHRYRTk5dzF2TXFFUXREWUUwV3VqS3UzcHdwU3NNRWYyRTM5QlBKelpQUmlKSXBHVmN4TEsxbXpCSkhaTVgxVTA?oc=5",
       "primary": false
     },
     {
@@ -360,21 +405,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRFEtUWdkWVczRXgzLVRjTzlFSGZJU2dOMGJBQXFmNVNzc21MLXVGUHZGRnR6UG9KdDY4OVYtY3FESGRHZWlrY1lEaUVDaDhiSm1JTXp5WDZ3bWVsVXFXYlZBLWU3SVVNZ2xJcS05bGpUazJuQ1B3QmhPLU5qVEhua2tTc0ZFc1RFMFh0ZGw3VWZwOVRBNEFua3dVYlRZOWFRQ29sVmsycmVYdDR1ck5fLXBsMFg1dkhoQnNRN0I0RG9PcV9yQnFXVkNR?oc=5",
-      "primary": false
-    },
-    {
-      "id": "3bfc14d9fa23e905113c",
-      "leader": "ardent",
-      "date": "2026-12-27T06:17:53+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Entire Shillong ropeway plateau non-negotiable: Ardent - Meghalaya Monitor",
-      "summary": "Entire Shillong ropeway plateau non-negotiable: Ardent Meghalaya Monitor",
-      "source": "Meghalaya Monitor",
-      "reported_source": "Meghalaya Monitor",
-      "source_domain": "meghalayamonitor.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHBZbG9oU3B4TGY5LXVGemZPdksyZnVhb3NXd09nLWNNWFYyTzJYdUJjdDJJNWhPQXZ0Y1ljRjFDUDhmQzRoRlA1R2xkcEFvNk4tZU0tXzhEVnM5Wk1zcmwxNGV3MHFRU3YxQWRpLXkzV1hsY1hkQU81ZWIzbFFseUNySC1OcHkyQ1ZZ?oc=5",
       "primary": false
     },
     {
@@ -1755,6 +1785,21 @@
       "source_domain": "highlandpost.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRE1FUXFoc1Z0Vi11empFaTNUZjcwclNueUlkN0lMX3haaExiTDluR0Ytck9HUGIwM2ZwYjNtRnRYZnJ2SnZYYjBSV1R3UWJObmw5dDdDSjBmQWJmaUh6cy1NNjUzT0pFUXROc1BOalVVVVFsdnRodFFfa0J4UFRKcjItTXhoX2F2Ymdvb1M1UlRWTHNWZWNN?oc=5",
+      "primary": false
+    },
+    {
+      "id": "bda8723e09a1d1586a06",
+      "leader": "mukul",
+      "date": "2026-12-21T09:30:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Forest staff from four Northeast states trained in Hoolock Gibbon conservation - EastMojo",
+      "summary": "Forest staff from four Northeast states trained in Hoolock Gibbon conservation EastMojo",
+      "source": "EastMojo",
+      "reported_source": "EastMojo",
+      "source_domain": "eastmojo.com",
+      "source_tier": "Regional / national media",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS1NnWnBSU2xZSGMxWmxsV2szOEc3RFVCUDZxZUwtN1Ayc3pWWW5tWllON2VLSF80aHVIOW9MMFFRQlZEb1pUcW1rOEpuYVhtbEFORUJpS05IYU1NYWxKbGdualVOLWNqRVpZSC1UajhIMklfTjBqSkp5Yml5Rk1FQ1RjR1Ruc1dRVGJ5SkNYT1otU1lpZkVkUTdyUGpaZ1hyWHIzRFdRNVVTcVFBNkxacUk0M01TXzJ3TVFGMDMxTUg?oc=5",
       "primary": false
     },
     {
@@ -7455,51 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR2tnX3p4M3JGcy1xc0lRVV9Gak41UWZlUTlNX1paVXVMamM0ejRYN1RHSjFNRDNYMmpZS2lxWUYzN2dBZWdIN1A0d2dYN2hDbVh2ZHZnWmM3ZVN3ZEdsUzZWdHBRN255Wm9CdmZXckI2SjVyOFluUG8yRExRNF96RGo3OVByYjlpYlJSbUx3SQ?oc=5",
-      "primary": false
-    },
-    {
-      "id": "96b51ee84a2d5aa3e31b",
-      "leader": "bernard",
-      "date": "2026-11-09T00:01:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Thousands join Eucharistic procession in city - The Shillong Times",
-      "summary": "Thousands join Eucharistic procession in city The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR2tnX3p4M3JGcy1xc0lRVV9Gak41UWZlUTlNX1paVXVMamM0ejRYN1RHSjFNRDNYMmpZS2lxWUYzN2dBZWdIN1A0d2dYN2hDbVh2ZHZnWmM3ZVN3ZEdsUzZWdHBRN255Wm9CdmZXckI2SjVyOFluUG8yRExRNF96RGo3OVByYjlpYlJSbUx3SQ?oc=5",
-      "primary": false
-    },
-    {
-      "id": "1e7050ef047533d4ae2d",
-      "leader": "saleng",
-      "date": "2026-11-08T23:58:01+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Cong accuses govt of claiming credit for GHADC electoral reform - The Shillong Times",
-      "summary": "Cong accuses govt of claiming credit for GHADC electoral reform The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTWt1bVFKR1ZlSGtmNnF0MGl0eWU4U1R2M2Y5TTUzU2lkME1FNElKNnRDOUFrZEpBS1hfR3dOQWs1MG9OeTRQTFVqYzhYdXpTTF9ibWd4eFJTQUJzRUVBY0gxdTNtdzVGZHlqU2lYWDZYaTJqTlQyc013THRTSVEzWlNEVnFzQkphTzMyanVuRDlGTjQzY3JaM05ScDBkbFV3YUt1R2lFWQ?oc=5",
-      "primary": false
-    },
-    {
-      "id": "1964f80c5c08400fd13c",
-      "leader": "saleng",
-      "date": "2026-11-08T23:49:27+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "GH gearing up for Wangala festival - The Shillong Times",
-      "summary": "GH gearing up for Wangala festival The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTnNpMXBybzRtMS1BLWU0MUU3NjUyZk5RZmxlcV9fSkRuamJFRTBvdXVQT2ZsYmVaMEVLNjV4d2xOVnVYRDFuVktqa2pEdHczamxfOGJ4WHNKTTNtTEI0dkVrN2pVb0Nkb1NOeFlzT25vYmhkWG1fdXJnLWxSU0hVZg?oc=5",
       "primary": false
     }
   ]
