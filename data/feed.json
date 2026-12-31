@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-31T03:41:26.788522+00:00",
+  "generated_at": "2026-12-31T06:38:39.358272+00:00",
   "status": "updated",
   "items": [
+    {
+      "id": "2b2ff0f27585a9a5429c",
+      "leader": "mukul",
+      "date": "2026-12-30T21:39:52+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Established 1945 | Page 23880 - The Shillong Times",
+      "summary": "Established 1945 | Page 23880 The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TdHZPQUdVaXdBUmdjUzZWNHkxM3I0NjU5dzdnVEhod2FLaWxQRjZrekIwLXpYX0JKWVJoOG1ZYmZ1ZDhBVm1mb1lzcGRRVzNBWkZaNW9OVFN1VVU?oc=5",
+      "primary": false
+    },
     {
       "id": "3249ef5d7cf640284965",
       "leader": "mukul",
@@ -15,6 +30,21 @@
       "source_domain": "indianexpress.com",
       "source_tier": "Regional / national media",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWdmOHdBdERDQ3RPY0djS1JOZzBmOWNFQWNDRF80aklBYmxTbXdBUW5rSkthU3M4aUZnSWxBanpjUkQzLWhkNm5iVzR2QS14UGh4by1fTTdESEJBd2VEMHRYRTk5dzF2TXFFUXREWUUwV3VqS3UzcHdwU3NNRWYyRTM5QlBKelpQUmlKSXBHVmN4TEsxbXpCSkhaTVgxVTA?oc=5",
+      "primary": false
+    },
+    {
+      "id": "44fcba785638b47061e3",
+      "leader": "saleng",
+      "date": "2026-12-30T20:20:13+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Attacks on Christians in Bengal: Why is CM Conrad Sangma silent? - Meghalaya Monitor",
+      "summary": "Attacks on Christians in Bengal: Why is CM Conrad Sangma silent? Meghalaya Monitor",
+      "source": "Meghalaya Monitor",
+      "reported_source": "Meghalaya Monitor",
+      "source_domain": "meghalayamonitor.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUswdVRGbGRKTXVONXgwMUg1djljOE9CZ0hjcktmVkZjeXFET0h6ajZFdGtmTkQyelNpRkFQSGZCUHk3MFlWcWQ3cXp3V0VXeXZvQWpGQU9lUXVpYjZiOTR5RGhiMWpTbzNpQmdVTTdSd2FhMTBUWnVmMDFTeWFyZ0loYlVySDNRNU9yRExzOHlad0RwTGI0?oc=5",
       "primary": false
     },
     {
@@ -2163,21 +2193,6 @@
       "primary": true
     },
     {
-      "id": "44fcba785638b47061e3",
-      "leader": "saleng",
-      "date": "2026-12-20T14:02:58+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Attacks on Christians in Bengal: Why is CM Conrad Sangma silent? - Meghalaya Monitor",
-      "summary": "Attacks on Christians in Bengal: Why is CM Conrad Sangma silent? Meghalaya Monitor",
-      "source": "Meghalaya Monitor",
-      "reported_source": "Meghalaya Monitor",
-      "source_domain": "meghalayamonitor.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUswdVRGbGRKTXVONXgwMUg1djljOE9CZ0hjcktmVkZjeXFET0h6ajZFdGtmTkQyelNpRkFQSGZCUHk3MFlWcWQ3cXp3V0VXeXZvQWpGQU9lUXVpYjZiOTR5RGhiMWpTbzNpQmdVTTdSd2FhMTBUWnVmMDFTeWFyZ0loYlVySDNRNU9yRExzOHlad0RwTGI0?oc=5",
-      "primary": false
-    },
-    {
       "id": "faeb32dee34701e27ca6",
       "leader": "saleng",
       "date": "2026-12-20T03:47:05+00:00",
@@ -4235,7 +4250,7 @@
     {
       "id": "ef9bd989c43e32115120",
       "leader": "mukul",
-      "date": "2026-12-07T09:23:17+00:00",
+      "date": "2026-12-07T08:00:00+00:00",
       "type": "news",
       "category": "News",
       "title": "Meghalaya Assembly to hold special session on December 9 to discuss delimitation - India Today NE",
@@ -7485,21 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5peGFQUmdXSnZaSFhNbDFNa2oyRTZ6alBwbmlHaGswRjhFS01GazVlMkVBdHd0cVhQTTgzSXJxTW9jemQxbU5uV3poTmlxbXZRZnRSWWlnLTkzbldUVnF3NkJ0dkYyNVE?oc=5",
-      "primary": false
-    },
-    {
-      "id": "4b7579b9b4680637a6ed",
-      "leader": "bernard",
-      "date": "2026-11-09T08:00:00+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "From festivals to faith: Accountability must be fixed - Meghalaya Monitor",
-      "summary": "From festivals to faith: Accountability must be fixed Meghalaya Monitor",
-      "source": "Meghalaya Monitor",
-      "reported_source": "Meghalaya Monitor",
-      "source_domain": "meghalayamonitor.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0Zqbjh2aE93bGUzRmRrU0NxS1NJQnJscHRVUjVjMFp1bnJoZ2J2cENWOEstblJOTngyYm8xV1ZxVEh1QllHLVI5ZFRVd2Z5aDhsYzVVR1M4bktJREdpTVZUWENBWG1EMnp2bUx4Q0xnajk4SUhMWXRqY2VKT0FNajBYcnVlZU1GSFE?oc=5",
       "primary": false
     }
   ]
