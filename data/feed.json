@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:46:23.816416+00:00",
+  "generated_at": "2027-01-01T07:06:08.692126+00:00",
   "status": "updated",
   "items": [
     {
@@ -45,6 +45,21 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSQTNaTFlNTVZfVmQ5X0hlR1ZfMjVLUVhDNDcwaHp6empXa3FWU2czTF8tckVXdngxWVVCZHNCNEN4OTV5WXY3dW9yemlESXY3bWtxT3BYVUVWVGM?oc=5",
+      "primary": false
+    },
+    {
+      "id": "9699d8af8ac7236c2b19",
+      "leader": "saleng",
+      "date": "2026-12-31T07:11:09+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Established 1945 | Page 22523 - The Shillong Times",
+      "summary": "Established 1945 | Page 22523 The Shillong Times",
+      "source": "The Shillong Times",
+      "reported_source": "The Shillong Times",
+      "source_domain": "theshillongtimes.com",
+      "source_tier": "Meghalaya media",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tcEVkNHhiN19oaHMyQ3YwaEtMclRZTHdhVGgyMlhnU21ORzdjZkRxMzlOUG9PdEJ0YWRHcm1weXFMOG9SRUM0Z0dyelhRZzVMZmVqWGlpTWM0YTQ?oc=5",
       "primary": false
     },
     {
@@ -4668,6 +4683,21 @@
       "primary": false
     },
     {
+      "id": "daa1ee8776c159212e98",
+      "leader": "saleng",
+      "date": "2026-12-03T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "GHADC elections: Meghalaya Cabinet approves electoral roll schedule, draft list on December 11 - India Today NE",
+      "summary": "GHADC elections: Meghalaya Cabinet approves electoral roll schedule, draft list on December 11 India Today NE",
+      "source": "India Today NE",
+      "reported_source": "India Today NE",
+      "source_domain": "indiatodayne.in",
+      "source_tier": "Regional / national media",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQ09JQlBJamhGQl96V2Y1dmxtTHFCRDh6LTd2a2xMd1ZPRllnNkQwOUVHbWxsTmhpWDFZelhaWGMwem1QbjYzVDZSNFEtTi1YWjlUUk8xRjJUZWNFbmVfbzJKQ3Z5TkpvdGYwWklUWWx6bVI1bFd5MGszcVVueVNFTVpUelRsOC1oWmh1UXY1cUM2d3JqNExlempOdERWZmFDSS1iRkV6N3ozQUNDNVhWVUcwX29kNHh3VHlkZkVlTFR0cG5sc2k4cTNLVUt4cHZMNEl4WWZ3MlJwWjh2eS1xYTlqVWhnZ25DR0VV0gHwAUFVX3lxTE45aFVJdGNCSkI2ZW9nWHlBc05CUzNBV1NuSzM2SG5YUWNiQUNFaFdjSDVlaTFiOVdzXzV2ODVYNlZKdjVRUnpDd1FNMmZpTlhEd0NGSG91bVFJdjVXMThRbldha3dvVFJtUTFTRk1WVkN2QWJMcGpRNDFyNml6YmZWcGlfcG1HRFRIcXVKalIyekludDVab1lQODlMZGJQTVl3M25RMjVKa05PelFQZHNNOW00T2Zod19mWEdXVkV4UDFRM1ZKSlRfQmRKUzhrQzVfWjJvbUJyT3IxRU5UR3RmWm0yZmFTZVE2RDlhVGhuTw?oc=5",
+      "primary": false
+    },
+    {
       "id": "bf888f7d60c772491984",
       "leader": "bernard",
       "date": "2026-12-03T00:32:19+00:00",
@@ -4800,6 +4830,21 @@
       "source_domain": "nenow.in",
       "source_tier": "Regional / national media",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YRXl5Y0hQQnROQ1ZuSzQwYmNJTjB1UE5pSkNLRlFpeldPejZqZGZpbUdxQkdLQjJfa3BNV0stakk3aHdkZC1PMlRQSE5zSXhuU09IdkhJRTBzMEUzUVowem80NUlfVHVncXhpVA?oc=5",
+      "primary": false
+    },
+    {
+      "id": "7c2d984fe8be283388eb",
+      "leader": "saleng",
+      "date": "2026-12-02T08:00:00+00:00",
+      "type": "news",
+      "category": "News",
+      "title": "Meghalaya CM congratulates PM Modi on passage of three bills linked to women's reservation - India Today NE",
+      "summary": "Meghalaya CM congratulates PM Modi on passage of three bills linked to women's reservation India Today NE",
+      "source": "India Today NE",
+      "reported_source": "India Today NE",
+      "source_domain": "indiatodayne.in",
+      "source_tier": "Regional / national media",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZlhHQUt2YjY0X2NfTDRqeGo5VVgzUkJ0R0RRVFZUQzM5czJDMWtId094N2FBcG5MSWhwVThHeUJrZ2VFcXN6T3Foc0JzNlZDaTB4V1Q5aTMzRURiTFlNM0RFd2RQc2x6V3pyc3hRa0I3c3VCSUUwdVI5UG5wXzZpd2UzQjBRdnZ1Nm9oZ2NkYWpSNV9CWkJRTXJSVTdsUmc4aWtUM09LcnVrN3BfdGtScmx6eXg4aXdhTFVWSFVsM25xN1VodzR4ZVFwZkhGb09pSmhaeTY5M3R5OFF5QWtGYnlhVWI0RFnSAewBQVVfeXFMT2VSYXdnNDNVcnJZeUNhVjRRdVJzb09NWWhLTnFENWZaTHdVYWtiVktPTDRFWGNCVjAtR2lpcTFwN0s2NlVsWDBZTTZuT3g5R201dU5ILXFhb1NVSC1rVUZCSTU5TGkxYkZ1Ml9BMHNOdmZ0UlB1WnNjcmhxb2NGQ2dKdWJWX3hlN2pzaFVRM1YtOWFUci1CV0tnaUlNb1ZNYmxDam5nTF9fdC1Gb3Bxdmdic1dQaC1xSkpSWlBUa2s4SDBLTURWZDBMR3NPQ2pfcVM3NnBqeUxNR0ptMWt6XzhnQWJCQkNWb000aGQ?oc=5",
       "primary": false
     },
     {
@@ -7455,51 +7500,6 @@
       "source_domain": "theshillongtimes.com",
       "source_tier": "Meghalaya media",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOFRSb0VXU3RUWmZ3LUIxSlViazBERWs4RldmZ3NJVUthaDJoVTJqRlpsV3hvZ2RxYVJfZG1pMy16XzFFdjBjZnFLVFNRR1EteHFQMTBjNnl3NlNEb3praXFlV3RmV09TNm9QTm55OWJfUzJza21kQklnRVhBRnV0eVNUYVRncXcyd3JNZi1PRHg?oc=5",
-      "primary": false
-    },
-    {
-      "id": "4c93c6b19e1d1674b286",
-      "leader": "saleng",
-      "date": "2026-11-10T03:25:38+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "GHADC-ni niamrangko taridapna man·aniara NGO-rangni a·selsa: Saleng - The Shillong Times",
-      "summary": "GHADC-ni niamrangko taridapna man·aniara NGO-rangni a·selsa: Saleng The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUEJWWWR5Q1h2Si1aWFVZeFRkRGhSM3pjeG11QUZqa2FkdU03aVJOblpTa0g1Y0lpUi1ZTGUycHlPbGN5UWdxaXBiX1FWM3ppdlp6TXp2YVNJVmkwR05sNGRfNTRfdjdfenl4TXM2X0R1OTd4cFRuSkxidGFnTmVpZGh0YmNfcVd5OVM4SU5zMjdNRmtHdTdGTVBqVldGaVBKR0xzZlRPbUFuUW4zLTFiSmExdFE5WHJi?oc=5",
-      "primary": false
-    },
-    {
-      "id": "436dd0be75e6b17ed7f9",
-      "leader": "ardent",
-      "date": "2026-11-10T00:45:03+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Several MLAs, MDCs keen to join BJP, claims Rikman Momin - The Shillong Times",
-      "summary": "Several MLAs, MDCs keen to join BJP, claims Rikman Momin The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcnp5RUdtYnV2cW81azZXQWZzRm1RNl9ZWDRINjN5UzVaeFZDcFhnOTVtUElmNV9Fa0xVc1F5aDRJdm9rU3ViUTZ5eC0tLTVHaUQzcDJSN2ZwMlktSjVtaTFTV2YyQlVfVnZpeDdLZlVSaE5zLXNrT2lGQmVSVTVFN0ItdjVwUENEVXJ2MF8xcVJpVjN6TS1VenFzVQ?oc=5",
-      "primary": false
-    },
-    {
-      "id": "ac7bb78d6d704999a968",
-      "leader": "mukul",
-      "date": "2026-11-10T00:45:03+00:00",
-      "type": "news",
-      "category": "News",
-      "title": "Several MLAs, MDCs keen to join BJP, claims Rikman Momin - The Shillong Times",
-      "summary": "Several MLAs, MDCs keen to join BJP, claims Rikman Momin The Shillong Times",
-      "source": "The Shillong Times",
-      "reported_source": "The Shillong Times",
-      "source_domain": "theshillongtimes.com",
-      "source_tier": "Meghalaya media",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcnp5RUdtYnV2cW81azZXQWZzRm1RNl9ZWDRINjN5UzVaeFZDcFhnOTVtUElmNV9Fa0xVc1F5aDRJdm9rU3ViUTZ5eC0tLTVHaUQzcDJSN2ZwMlktSjVtaTFTV2YyQlVfVnZpeDdLZlVSaE5zLXNrT2lGQmVSVTVFN0ItdjVwUENEVXJ2MF8xcVJpVjN6TS1VenFzVQ?oc=5",
       "primary": false
     }
   ]
